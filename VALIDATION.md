@@ -1,5 +1,24 @@
 # Validation
 
+## Colemak-DH restored with swapped thumbs, 21 November 2026
+
+- The left-half firmware built using the pinned ZMK and HUD sources. The previous right-half builds for Colemak-DH and QWERTY have identical hashes, so this keymap change needs only the left half flashed if the prior right firmware is installed.
+- All 16 ZMK simulator scenarios passed, including both thumb taps, the Nav and Num holds, F+P backtick, right-hand Cmd plus F+P, W+F+P fence trigger, sequential F/P typing, punctuation, navigation and clipboard actions. The simulator does not establish physical timing or Raycast expansion.
+- The 38-key diagrams and layer HUD data were regenerated and validated. This firmware and HUD update have not yet been tested on the physical keyboard.
+
+## Space and Backspace swap, 20 November 2026
+
+- The left-half firmware rebuilt successfully. Simulator checks passed for the new Backspace and Space taps, Num and Nav holds, and the Sym-layer right parenthesis. The right-half firmware from the preceding QWERTY build remains byte-for-byte identical to the previous right build.
+- Base and Tap diagrams and the HUD data were regenerated and validated. The new firmware has not yet been tested on the physical keyboard. Nav retains its existing Backspace editing key on the right middle thumb while Nav is active.
+
+## QWERTY trial, 20 November 2026
+
+- Both XIAO nRF52840 Totem halves compiled with the pinned ZMK and HUD sources. The QWERTY right-hand UF2 is byte-for-byte identical to the previous right build; the left must be flashed to change the layout. The previous Colemak-DH left UF2 is retained locally as a rollback.
+- Fourteen ZMK native simulator scenarios passed, including C+V backtick, right-hand Cmd plus C+V, X+C+V emitting the Raycast trigger without Enter, overlapping E and R typing as letters, Sym apostrophe, Backspace, punctuation, navigation and clipboard actions. Simulation cannot establish physical chord comfort or timing, or test Raycast expansion.
+- The 38-key diagrams were regenerated and validated; the HUD importer accepted ten layers and the two combos. The QWERTY firmware and updated HUD have not yet been tested together on the physical keyboard.
+
+## Previous Colemak-DH validation
+
 Validated locally on 16 November 2026 against Miryoku ZMK source `559aa4beae75cb3206ab411b7da2adb9665c6896`, ZMK `4dd95d7840eb3d5a3f59bb29fbf1ab054715ef85` and Zephyr `10ba6d0cb38bc3d258775d27982f707599320085`.
 
 - Both wireless XIAO nRF52840 Totem halves compiled and linked locally.

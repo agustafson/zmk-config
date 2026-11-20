@@ -4,16 +4,16 @@ This plan practises three things together: Colemak-DH letters, Miryoku's thumb l
 
 ## Before you start
 
-- **With the Totem:** use the macOS **U.S. or ABC** input source. The firmware already produces Colemak-DH; applying another layout on the Mac will remap it a second time.
-- **Without the Totem:** leave the MacBook in QWERTY or use a separately installed Colemak-DH macOS input source. Apple's built-in Colemak is standard Colemak, not DH. If you use a DH source on the MacBook, switch back to U.S./ABC for the Totem unless you have independently configured per-device remapping. The [Colemak-DH project](https://colemakmods.github.io/mod-dh/) provides information about layouts and downloads.
-- Keep the [base diagram](../draw/miryoku-base.png) and [all-layer diagram](../draw/miryoku-layers.png) visible. Check a website's on-screen keyboard carefully: it may show a conventional physical keyboard or standard Colemak rather than your split Totem and its layers. Trust the characters the site asks for and your diagram over its finger illustration.
+- **With the Totem:** use the macOS **U.S. or ABC** input source. The firmware already produces Colemak-DH; applying another layout on the Mac will remap it again.
+- **Without the Totem:** use the normal macOS U.S. or ABC input source on the built-in QWERTY keyboard.
+- Keep the [base diagram](../draw/miryoku-base.png) and [all-layer diagram](../draw/miryoku-layers.png) visible. Check a website's on-screen keyboard carefully: it may show a conventional row-staggered keyboard rather than your split Totem and its layers. Trust the characters the site asks for and your diagram over its finger illustration.
 - Use a relaxed hand position and take breaks. Try the physical keyboard and layer timings before making a major change. A short daily session is plenty to start; pause if you feel pain, tingling or persistent discomfort.
 
 ## A 25–30 minute practice session
 
 1. **5 min — find letters.** Use [keybr](https://www.keybr.com/) or a slow alphabet/word exercise. Glance at the diagram when needed. Aim for relaxed, consistent fingers and low errors rather than speed.
 2. **7 min — useful bigrams.** In [Ngram Type](https://ranelpadon.github.io/ngram-type/), try Bigrams, Top 50, Combination 3 and Repetition 3. Include pairs such as `th he in er an re on at en nd`. Gradually increase Combination to 5–10, then lower Repetition toward 1. Keep speed thresholds low enough that you aren't trapped. Its [instructions](https://github.com/ranelpadon/ngram-type#features) describe the lesson controls and Custom data source.
-3. **4 min — trigrams and awkward pairs.** Choose common trigrams or enter a few of your own difficult pairs in Ngram Type's Custom data source. Focus on clean transitions, especially common patterns involving the DH positions. [TypingFirst's bigram lesson](https://www.typingfirst.com/ngram-typing-practice/bigram-part-1.htm) is a simple alternative.
+3. **4 min — trigrams and awkward pairs.** Choose common trigrams or enter a few of your own difficult pairs in Ngram Type's Custom data source. Focus on clean transitions, especially patterns that feel awkward on the column-staggered keyboard. [TypingFirst's bigram lesson](https://www.typingfirst.com/ngram-typing-practice/bigram-part-1.htm) is a simple alternative.
 4. **5 min — ordinary text.** In [Monkeytype](https://monkeytype.com/), choose an English word test and practise at a comfortable pace. Once the letters feel less surprising, turn on its **punctuation** option; try **numbers** separately before combining them. Its [project documentation](https://github.com/monkeytypegame/monkeytype#features) lists both modes.
 5. **5–9 min — symbols and real code.** Work through one of the symbol drills below, then a short Go or TypeScript example in a scratch editor or code trainer. Start this on day one, even if you spend just a minute or two. Finish by practising a few real navigation or shortcut actions.
 
@@ -30,7 +30,7 @@ Only paste code into third-party websites if you're allowed to share it. The exa
 
 ## Symbol and layer drills
 
-Use the layer diagram rather than memorising everything at once. Hold the **right inner Enter thumb for Sym** and the **right Backspace thumb for Num**. Practise deliberately pressing the target key while holding the layer, releasing the layer, and returning to letters. First type each group slowly, then mix it into words or code:
+Use the layer diagram rather than memorising everything at once. Hold the **right inner Enter thumb for Sym** and the **right Space thumb for Num**. Practise deliberately pressing the target key while holding the layer, releasing the layer, and returning to letters. First type each group slowly, then mix it into words or code:
 
 1. **Pairs:** `()` `{}` `[]` `<>`. Try `(name)`, `{value}`, `[index]` and `<Type>`; include the closing character every time.
 2. **Operators and separators:** `=` `+` `-` `_` `:` `;` `/` and `\`. Then `:=`, `!=`, `==`, `=>`, `->`, `&&`, `||` and `//`.

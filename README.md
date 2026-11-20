@@ -17,7 +17,7 @@ The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is 
 | Left, outer to inner | Right, inner to outer |
 | --- | --- |
 | Escape / Media | Enter / Sym |
-| Space / Nav | Backspace / Num |
+| Backspace / Nav | Space / Num |
 | Tab / Mouse | Escape / Fun |
 
 F+P sends a backtick. W+F+P types the Raycast snippet trigger `;;fence` and does not itself send Enter. See [MIRYOKU.md](MIRYOKU.md) for configuration and testing, and [the full layer diagram](draw/miryoku-layers.png).
@@ -28,7 +28,7 @@ For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hu
 
 These instructions are for the **default Miryoku configuration**, a Mac and a wireless Totem with a XIAO nRF52840 in each half. This config assumes the original Totem matrix and left-central wiring; the controller model is confirmed, but the purchased board's wiring has not yet been verified. Check the seller's wiring or source against `config/boards/shields/totem/` before flashing.
 
-The left and right halves need **different firmware files** and must each be connected and flashed separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
+The left and right halves use **different firmware files**. For the Colemak-DH trial, the locally built right file matches the previous right firmware byte for byte, so only the left half needs reflashing if the previous build is already installed. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
 
 ### Build locally with Docker
 
@@ -75,17 +75,17 @@ Use the macOS **U.S. or ABC** input source when testing: the firmware produces C
 
 ### Build later with GitHub Actions
 
-Once this repository has a GitHub remote and has been pushed, a push triggers the included build workflow. Open the repository's **Actions** tab, select a successful **Build Totem firmware** run, download its `firmware` artifact and extract it. Match the filenames containing `totem_left` and `totem_right` to the corresponding halves, then follow the USB steps above. The workflow builds the default configuration only and has not yet been run on GitHub.
+Once this repository has a GitHub remote and has been pushed, a push triggers the included build workflow. Open the repository's **Actions** tab, select a successful **Build Totem firmware** run, download its `firmware` artifact and extract it. Match the filenames containing `totem_left` and `totem_right` to the corresponding halves, then follow the USB steps above. The workflow builds the default configuration only.
 
 ## Structure and building
 
 - `config/` contains the active ZMK configuration, Totem shield and vendored Miryoku files. `config/miryoku/custom_config.h` contains the personal layer overrides.
-- `build.yaml` selects the left and right XIAO BLE targets. `.github/workflows/build.yml` is prepared for GitHub Actions; it has not yet run on GitHub.
+- `build.yaml` selects the left and right XIAO BLE targets. `.github/workflows/build.yml` builds both halves on GitHub Actions.
 - `zephyr/`, `src/` and `dts/` form the custom ZMK module for the fence trigger; they are needed to build the active layout.
 - `draw/` contains generated diagrams and their generator. `tests/` contains simulator checks; [VALIDATION.md](VALIDATION.md) describes what has and has not been tested.
 - `alternatives/` contains other layouts for reference and separate builds. `docs/` contains the learning plan.
 
-This repository has no GitHub remote yet. Once you create a remote and push, the workflow should build the default on changes; verify its first run before relying on the artifacts. Dependencies are pinned in `config/west.yml`. The prior local builds and simulated key tests are documented in [VALIDATION.md](VALIDATION.md). Do not treat the firmware as verified on physical hardware.
+A push triggers the GitHub Actions build; download artifacts from the successful run for the commit you intend to flash. Dependencies are pinned in `config/west.yml`. The prior local builds and simulated key tests are documented in [VALIDATION.md](VALIDATION.md). Do not treat the firmware as verified on physical hardware.
 
 ## Hardware and input source
 

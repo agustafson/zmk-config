@@ -54,13 +54,13 @@ layers:
     h: 3 mods
   - t: Esc
     h: Media
-  - t: Space
+  - t: Bspc
     h: Nav
   - t: Tab
     h: Mouse
   - t: Enter
     h: Sym
-  - t: Bspc
+  - t: Space
     h: Num
   - t: Esc
     h: Fun
@@ -141,10 +141,10 @@ layers:
   - t: Meh
     h: 3 mods
   - Esc
-  - Space
+  - Bspc
   - Tab
   - Enter
-  - Bspc
+  - Space
   - Esc
   Button:
   - Undo

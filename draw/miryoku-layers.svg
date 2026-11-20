@@ -299,7 +299,7 @@ text.label, text.footer { stroke: none; }
 </ns0:a></ns0:g>
 <ns0:g transform="translate(320, 245) rotate(15.0)" class="key keypos-33">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">Space</ns0:text>
+<ns0:text x="0" y="0" class="key tap">Bspc</ns0:text>
 <ns0:a href="#Nav">
 <ns0:text x="0" y="20" class="key hold layer-activator">Nav</ns0:text>
 </ns0:a></ns0:g>
@@ -317,7 +317,7 @@ text.label, text.footer { stroke: none; }
 </ns0:a></ns0:g>
 <ns0:g transform="translate(531, 245) rotate(-15.0)" class="key keypos-36">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">Bspc</ns0:text>
+<ns0:text x="0" y="0" class="key tap">Space</ns0:text>
 <ns0:a href="#Num">
 <ns0:text x="0" y="20" class="key hold layer-activator">Num</ns0:text>
 </ns0:a></ns0:g>

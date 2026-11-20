@@ -33,7 +33,7 @@ MIRYOKU_X(FUN, "Fun")
 &kp Q, &kp W, &kp F, &kp P, &kp B, &kp J, &kp L, &kp U, &kp Y, &kp SQT, \
 U_MT(LCTRL,A), U_MT(LALT,R), U_MT(LSHFT,S), U_MT(LGUI,T), &kp G, &kp M, U_MT(LGUI,N), U_MT(LSHFT,E), U_MT(LALT,I), U_MT(LCTRL,O), \
 U_LT(U_BUTTON,Z), U_MT(RALT,X), &kp C, &kp D, &kp V, &kp K, &kp H, &kp COMMA, U_MT(RALT,DOT), U_LT(U_BUTTON,SLASH), \
-U_NP, U_NP, U_LT(U_MEDIA,ESC), U_LT(U_NAV,SPACE), U_LT(U_MOUSE,TAB), U_LT(U_SYM,RET), U_LT(U_NUM,BSPC), U_LT(U_FUN,ESC), U_NP, U_NP
+U_NP, U_NP, U_LT(U_MEDIA,ESC), U_LT(U_NAV,BSPC), U_LT(U_MOUSE,TAB), U_LT(U_SYM,RET), U_LT(U_NUM,SPACE), U_LT(U_FUN,ESC), U_NP, U_NP
 
 // No bindings lead here, and even direct activation cannot type QWERTY.
 // The physical mapping still supplies Hyper and Meh on the outer pinkies.
@@ -48,7 +48,7 @@ U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP
 &kp Q, &kp W, &kp F, &kp P, &kp B, &kp J, &kp L, &kp U, &kp Y, &kp SQT, \
 &kp A, &kp R, &kp S, &kp T, &kp G, &kp M, &kp N, &kp E, &kp I, &kp O, \
 &kp Z, &kp X, &kp C, &kp D, &kp V, &kp K, &kp H, &kp COMMA, &kp DOT, &kp SLASH, \
-U_NP, U_NP, &kp ESC, &kp SPACE, &kp TAB, &kp RET, &kp BSPC, &kp ESC, U_NP, U_NP
+U_NP, U_NP, &kp ESC, &kp BSPC, &kp TAB, &kp RET, &kp SPACE, &kp ESC, U_NP, U_NP
 
 // Inverted-T, with Page Up/Down on the inner index column instead of pinky.
 // Keep the existing Mac line navigation and a Nav-layer backtick.

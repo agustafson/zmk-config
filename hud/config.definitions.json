@@ -490,7 +490,7 @@
      "type": "key"
     },
     {
-     "tap": "Space",
+     "tap": "Bspc",
      "hold": "Nav",
      "shifted": "",
      "type": "key"
@@ -508,7 +508,7 @@
      "type": "key"
     },
     {
-     "tap": "Bspc",
+     "tap": "Space",
      "hold": "Num",
      "shifted": "",
      "type": "key"
@@ -950,7 +950,7 @@
      "type": "key"
     },
     {
-     "tap": "Space",
+     "tap": "Bspc",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -968,7 +968,7 @@
      "type": "key"
     },
     {
-     "tap": "Bspc",
+     "tap": "Space",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -3002,7 +3002,7 @@
      "h": "Media"
     },
     {
-     "t": "Space",
+     "t": "Bspc",
      "h": "Nav"
     },
     {
@@ -3014,7 +3014,7 @@
      "h": "Sym"
     },
     {
-     "t": "Bspc",
+     "t": "Space",
      "h": "Num"
     },
     {
@@ -3108,10 +3108,10 @@
      "h": "3 mods"
     },
     "Esc",
-    "Space",
+    "Bspc",
     "Tab",
     "Enter",
-    "Bspc",
+    "Space",
     "Esc"
    ],
    "Button": [

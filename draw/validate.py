@@ -18,7 +18,10 @@ assert layers['Nav'][4] == '`'
 assert layers['Mouse'][5:9] == ['Scroll Up', 'Scroll Left', 'Mouse Up', 'Scroll Right']
 assert layers['Mouse'][15:19] == ['Scroll Down', 'Mouse Left', 'Mouse Down', 'Mouse Right']
 assert layers['Nav'][26:31] == layers['Mouse'][26:31] == ['Redo', 'Paste', 'Copy', 'Cut', 'Undo']
-assert layers['Base'][36]['t'] == 'Bspc' and layers['Base'][37]['t'] == 'Esc'
+assert layers['Base'][33] == {'t': 'Bspc', 'h': 'Nav'}
+assert layers['Base'][36] == {'t': 'Space', 'h': 'Num'}
+assert layers['Base'][37]['t'] == 'Esc'
+assert layers['Tap'][33] == 'Bspc' and layers['Tap'][36] == 'Space'
 assert layers['Fun'][4] == '`' and layers['Fun'][14] == 'Fence'
 assert layers['Base'][30]['t'] == '/' and layers['Base'][30]['s'] == '?'
 assert layers['Sym'][33] == ')' and layers['Num'][33]['s'] == ')'
