@@ -23,19 +23,8 @@
     magic_shift_tap: magic_shift_tap {
       compatible = "zmk,behavior-mod-morph";
       #binding-cells = <0>;
-      bindings = <&shift_repeat>, <&caps_word>;
+      bindings = <&sk LSHFT>, <&caps_word>;
       mods = <MOD_LSFT>;
-    };
-    shift_repeat: shift_repeat {
-      compatible = "zmk,behavior-adaptive-key";
-      #binding-cells = <0>;
-      bindings = <&sk LSHFT>;
-      repeat {
-        trigger-keys = <A B C D E F G H I J K L M N O P Q R S T U V W X Y Z>;
-        bindings = <&key_repeat>;
-        max-prior-idle-ms = <1200>;
-        strict-modifiers;
-      };
     };
     fence: fence { compatible = "custom,behavior-fence"; #binding-cells = <0>; };
     combo_fence: combo_fence { compatible = "custom,behavior-combo-fence"; #binding-cells = <0>; };

@@ -39,12 +39,6 @@ manifest:
       url: https://github.com/rafaelromao/zmk-layer-hud
       revision: ddf52fb44a29fd7de2b260a465604c016b934458 # v1.2.0
 
-    # Magic Shift: repeat a recent letter, otherwise one-shot Shift.
-    - name: zmk-adaptive-key
-      remote: urob
-      path: modules/zmk/adaptive-key
-      revision: e987227d625e8863343baf16bd11ff90310482a5
-
     # Avoid downloading GBs of unused Zephyr modules. Remove this section to
     # restore the default (needed for less common hardware).
     - name: zephyr

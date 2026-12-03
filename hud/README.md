@@ -6,10 +6,10 @@ The integration is pinned to HUD commit `ddf52fb44a29fd7de2b260a465604c016b93445
 
 ## 1. Flash the updated left half
 
-On this Mac, `~/dev/zmk-config/build/firmware/totem_left_13key_colemak_dh.uf2` is the 13+13 trial. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_colemak_dh_swapped_thumbs.uf2` is the previous layout and a rollback. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
+On this Mac, `~/dev/zmk-config/build/firmware/totem_left_13key_colemak_dh_no_repeat.uf2` is the latest 13+13 trial. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_colemak_dh_swapped_thumbs.uf2` is the earlier layout and a rollback. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
 
 1. Connect the **left** half over USB and press its reset button twice quickly.
-2. Copy `totem_left_13key_colemak_dh.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
+2. Copy `totem_left_13key_colemak_dh_no_repeat.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
 3. After the drive disappears and the half restarts, connect the left half to the Mac and test normal typing.
 
 On this Mac, the older `totem_left_layer_hud.uf2` includes the QWERTY fallback; `totem_left_before_layer_hud.uf2` is older still and has no HUD. Both are rollback files, not the current layout. The regular `totem_left.uf2` name is used by the main build instructions and will be overwritten by a new build, so do not assume it remains a rollback. The freshly built right-hand firmware is byte-for-byte identical to the previous right-hand build in our local test, so the right half does not need reflashing. A macOS copy warning can appear when a successful UF2 write causes the drive to restart; test the keyboard rather than relying on that warning alone. See [ZMK's flash instructions](https://zmk.dev/docs/user-setup#flash-uf2-files).

@@ -1,5 +1,58 @@
 # Totem: 13 letter positions per hand
 
+## QWERTY-familiar G/H alternatives
+
+The user asked for a more QWERTY-familiar 13+13 option: keep G and H on the
+inner home keys, and retain familiar positions wherever practical. Three
+proposals keep **Q, W, A, G, H, Z, X, C, V and M** in their corresponding
+QWERTY positions. They are research candidates; the active firmware remains
+the Colemak-DH-derived 13+13 layout.
+
+```text
+Balanced:                         QWERTY P:
+Q W F D ·   · L U Y K            Q W F D ·   · L U Y P
+A R S T G   H N E I O            A R S T G   H N E I O
+Z X C V ·   · M J P B            Z X C V ·   · M J B K
+
+Keep P in current DH position:
+Q W F P ·   · L U Y K
+A R S T G   H N E I O
+Z X C V ·   · M J B D
+```
+
+The **balanced** version moves six letters relative to the current 13+13 DH
+trial. It gives up P's current location but avoids assigning P to the same
+pinky as O. The QWERTY-P option retains one more familiar position, but P and O
+share the right pinky, including common `OP`/`PO` sequences. The third changes
+only four letter positions from the current trial, but D and O share that pinky
+(`DO`/`OD`). The balanced version also has trade-offs: B/O share the pinky,
+P/I share the ring finger, and H/N/M share the right index. The two extra home
+positions are occupied by G and H, so P cannot also occupy an inner home key.
+
+In QWERTY on the comparable matrix, B's original location is the excluded
+left inner bottom position, so it cannot stay exactly there under the user's
+no-diagonal rule. P's original position is the **right top pinky**, not an
+inner index key. The QWERTY familiarity counts use logical matrix positions;
+the row-staggered MacBook and column-staggered Totem do not have identical
+physical geometry. They exclude punctuation and do not quantify transfer of
+finger motion or muscle memory.
+
+| Candidate | Exact QWERTY letter positions | Positions changed from 13+13 DH | Same-finger distinct-letter pairs, 90/10 proxy |
+| --- | ---: | ---: | ---: |
+| Current 13+13 DH | 7 | 0 | 1.760% |
+| Balanced G/H | 10 | 6 | 1.769% |
+| QWERTY P | 11 | 6 | 2.015% |
+| Keep DH P | 10 | 4 | 1.983% |
+
+The 90/10 metric combines independently normalized English and code letter
+pair datasets, as documented below; it omits punctuation, shifts, shortcuts,
+skipgrams, rolls, errors, ergonomics and actual speed. It is not an estimate
+of pain or a user study. The balanced candidate was the best same-finger score
+among the 120 permutations of P/D/J/K/B in five chosen positions with all
+other letters held fixed; it was not optimized over all 26-letter layouts or
+evaluated on held-out typing. Reproduce the displayed comparison with
+`python3 docs/layout-study/compare_familiar.py` from the repository root.
+
 ## Standard Colemak versus Colemak-DH, adapted to 13+13
 
 Both of these are **custom adaptations**, not the published layouts. The dots

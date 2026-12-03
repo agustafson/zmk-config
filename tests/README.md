@@ -8,4 +8,4 @@ Create a separate west workspace using a copy of this repository's `config/` dir
 ZMK_EXTRA_MODULES=/path/to/totem-miryoku-zmk ./run-test.sh /path/to/totem-miryoku-zmk/tests/13_key_trial
 ```
 
-The workspace's `config/west.yml` must contain the pinned adaptive-key and HUD dependencies. To check the system-layer sequence as well as the keycode snapshot, run `python3 /path/to/totem-miryoku-zmk/tests/13_key_trial/check_log.py /path/to/full-simulator.log`. The simulator fixture is one scenario, not a complete proof of all timing combinations.
+The workspace's `config/west.yml` must contain the pinned HUD dependency. To check the system-layer sequence as well as the keycode snapshot, run `python3 /path/to/totem-miryoku-zmk/tests/13_key_trial/check_log.py /path/to/full-simulator.log`. The simulator fixture is one scenario, not a complete proof of all timing combinations.

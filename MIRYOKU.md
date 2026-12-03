@@ -15,7 +15,7 @@ Compared with your previous Totem Colemak-DH layout, B and V move to the right, 
 
 | Left, outside to inside | Tap | Hold |
 | --- | --- | --- |
-| Outer | Magic: repeat a recent letter, otherwise one-shot Shift | Shift |
+| Outer | One-shot Shift | Shift |
 | Middle | Backspace | Nav |
 | Inner | Tab | Mouse |
 
@@ -25,7 +25,7 @@ Compared with your previous Totem Colemak-DH layout, B and V move to the right, 
 | Middle | Space | Num |
 | Outer | Escape | Fun |
 
-The left outer key replaces Escape/Media; Escape remains on the right outer thumb. Magic Shift follows the earlier urob-inspired behavior: a tap within 1,200 ms of an unmodified letter repeats it; otherwise it makes the next key shifted. After a pause or nonletter, double-tap to start Caps Word; tapping while Shift is active also starts it. Immediately after a letter, the repeat rule can take precedence, so do not assume every double-tap starts Caps Word. Caps Word continues over letters and ends on Space and many punctuation keys. Hold the key for ordinary Shift. One-shot Shift expires after 900 ms. These are initial timings and need a physical trial. A tap shortly after a letter repeats the letter, so use a hold for immediate capitalization if that is not what you want.
+The left outer key replaces Escape/Media; Escape remains on the right outer thumb. Tap Magic Shift to shift the next key, even immediately after typing a letter. Double-tap to start Caps Word; tapping while Shift is active also starts it. Caps Word continues over letters and ends on Space and many punctuation keys. Hold the key for ordinary Shift. One-shot Shift expires after 900 ms. These are initial timings and need a physical trial.
 
 Magic Shift is transparent through the active layers, so you can hold it and the Sym thumb together. The right middle thumb sends Backspace while Nav is held, as in the previous configuration. The left and right far-pinky keys send Hyper (Cmd+Ctrl+Option+Shift) and Meh (Ctrl+Option+Shift), useful for Homerow.
 
@@ -62,4 +62,4 @@ Hold **right outer Escape/Fun** for F1–F12 on the left in a numpad-like arrang
 - [Build and flash instructions](README.md#build-and-flash-the-totem)
 - [HUD setup and refresh](hud/README.md)
 
-The configuration uses pinned ZMK and Zephyr, the HUD module, and the pinned urob `zmk-adaptive-key` module. The custom fence code is in this repository. The root GitHub Actions workflow builds the root configuration after it is pushed; the firmware artifacts are not themselves committed. The previous local Colemak-DH UF2 remains available for rollback. See [VALIDATION.md](VALIDATION.md) for what was actually tested. Firmware simulation does not prove physical comfort, timing or Raycast behavior.
+The configuration uses pinned ZMK and Zephyr and the HUD module. The custom fence code is in this repository. The root GitHub Actions workflow builds the root configuration after it is pushed; the firmware artifacts are not themselves committed. The previous local Colemak-DH UF2 remains available for rollback. See [VALIDATION.md](VALIDATION.md) for what was actually tested. Firmware simulation does not prove physical comfort, timing or Raycast behavior.

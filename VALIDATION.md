@@ -1,5 +1,10 @@
 # Validation
 
+## Magic Shift without repeat, 3 December 2026
+
+- The revised left-half firmware built with the pinned ZMK, Zephyr and HUD sources, without the adaptive-key dependency. It is saved locally as `totem_left_13key_colemak_dh_no_repeat.uf2`; the prior 13+13 firmware and the earlier swapped-thumb firmware remain available as rollbacks. The right half and layer positions are unchanged.
+- The native-simulator scenario and keycode-log check passed: tap Magic immediately after F and the next A is shifted, without repeating F; one-shot Shift also works after idle, held Shift works on Sym, and double-tap Caps Word works immediately after a letter. The existing Nav, Sym, backtick, fence and Fun → Media → Base checks also passed. A simulator cannot determine physical comfort or timing; the new firmware has not yet been tested on the physical keyboard.
+
 ## 13+13 Colemak-DH trial, 3 December 2026
 
 - The left and right XIAO nRF52840 firmware compiled with the pinned ZMK, Zephyr, HUD and adaptive-key sources. The right UF2's SHA-256 matches `totem_right_colemak_only.uf2` byte for byte. The left trial is saved as `totem_left_13key_colemak_dh.uf2`; the previous swapped-thumb firmware is retained as a rollback. Firmware files are ignored by Git.

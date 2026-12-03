@@ -20,7 +20,7 @@ The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is 
 | Backspace / Nav | Space / Num |
 | Tab / Mouse | Escape / Fun |
 
-Magic tap repeats a recent letter or one-shot shifts; a double-tap after a pause or nonletter starts Caps Word. F+P sends a backtick. W+F+P types the Raycast snippet trigger `;;fence` and does not itself send Enter. See [MIRYOKU.md](MIRYOKU.md) for the timing, symbol layer and controls, and [the full layer diagram](draw/miryoku-layers.png).
+Magic tap activates one-shot Shift; double-tap starts Caps Word. F+P sends a backtick. W+F+P types the Raycast snippet trigger `;;fence` and does not itself send Enter. See [MIRYOKU.md](MIRYOKU.md) for the timing, symbol layer and controls, and [the full layer diagram](draw/miryoku-layers.png).
 
 For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hud/README.md). The firmware build includes its layer signal; the Mac app requires the documented pinned source and privacy patch.
 
@@ -28,7 +28,7 @@ For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hu
 
 These instructions are for the **default Miryoku configuration**, a Mac and a wireless Totem with a XIAO nRF52840 in each half. This config assumes the original Totem matrix and left-central wiring; the controller model is confirmed, but the purchased board's wiring has not yet been verified. Check the seller's wiring or source against `config/boards/shields/totem/` before flashing.
 
-The left and right halves use **different firmware files**. For the 13+13 trial, the locally built right file matches the previous right firmware byte for byte, so only the left half needs reflashing if the previous build is already installed. The experimental left file on this Mac is `build/firmware/totem_left_13key_colemak_dh.uf2`; the previous `totem_left_colemak_dh_swapped_thumbs.uf2` is a rollback. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
+The left and right halves use **different firmware files**. For the 13+13 trial, the locally built right file matches the previous right firmware byte for byte, so only the left half needs reflashing if the previous build is already installed. The latest experimental left file on this Mac is `build/firmware/totem_left_13key_colemak_dh_no_repeat.uf2`; `totem_left_13key_colemak_dh.uf2` is the previous 13+13 build with Magic Repeat, and `totem_left_colemak_dh_swapped_thumbs.uf2` is an earlier rollback. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
 
 ### Build locally with Docker
 

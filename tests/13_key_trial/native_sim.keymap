@@ -38,14 +38,16 @@
     ZMK_MOCK_PRESS(1,4,20) ZMK_MOCK_RELEASE(1,4,100)
     ZMK_MOCK_PRESS(0,7,20) ZMK_MOCK_RELEASE(0,7,100)
     ZMK_MOCK_RELEASE(3,3,300)
-    // A recently typed letter is repeated by tapping Magic Shift.
+    // Tapping Magic after F must shift the next letter, never repeat F.
     ZMK_MOCK_PRESS(0,2,20) ZMK_MOCK_RELEASE(0,2,100)
-    ZMK_MOCK_PRESS(3,2,20) ZMK_MOCK_RELEASE(3,2,1500)
-    // After idle, a tap should one-shot shift the next letter only.
     ZMK_MOCK_PRESS(3,2,20) ZMK_MOCK_RELEASE(3,2,100)
     ZMK_MOCK_PRESS(1,0,20) ZMK_MOCK_RELEASE(1,0,100)
     ZMK_MOCK_PRESS(1,1,20) ZMK_MOCK_RELEASE(1,1,1500)
-    // Two taps from idle, then two letters and Space, exercise Caps Word.
+    // After idle, a tap should one-shot shift the next letter only.
+    ZMK_MOCK_PRESS(3,2,20) ZMK_MOCK_RELEASE(3,2,100)
+    ZMK_MOCK_PRESS(1,0,20) ZMK_MOCK_RELEASE(1,0,100)
+    ZMK_MOCK_PRESS(1,1,20) ZMK_MOCK_RELEASE(1,1,100)
+    // Two taps immediately after a letter exercise Caps Word.
     ZMK_MOCK_PRESS(3,2,20) ZMK_MOCK_RELEASE(3,2,50)
     ZMK_MOCK_PRESS(3,2,20) ZMK_MOCK_RELEASE(3,2,100)
     ZMK_MOCK_PRESS(1,0,20) ZMK_MOCK_RELEASE(1,0,100)

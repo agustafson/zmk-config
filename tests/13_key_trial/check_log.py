@@ -8,12 +8,14 @@ log = Path(sys.argv[1]).read_text()
 presses = [(int(code, 16), int(implicit, 16)) for code, implicit in re.findall(
     r'hid_listener_keycode_pressed: usage_page 0x07 keycode 0x([0-9A-Fa-f]+) implicit_mods 0x([0-9A-Fa-f]+)', log)]
 # K H J B V, Backspace, Space, comma, slash, held Shift+slash, right
-# parenthesis, PgUp/PgDn/Up, F + repeat, one-shot Shift A then R,
-# double-tap Caps Word A/R, Space, V after Media is exited, then backtick
+# parenthesis, PgUp/PgDn/Up, F followed by one-shot Shift A then R,
+# another one-shot Shift A then R, double-tap Caps Word A/R, Space,
+# V after Media is exited, then backtick
 # and the literal ;;fence trigger. There must be no Enter keycode.
 expected = [(0x0e,0),(0x0b,0),(0x0d,0),(0x05,0),(0x19,0),(0x2a,0),(0x2c,0),
             (0x36,0),(0x38,0),(0xe1,0),(0x38,0),(0x27,2),(0x4b,0),(0x4e,0),
-            (0x52,0),(0x09,0),(0x09,0),(0xe1,0),(0x04,0),(0x15,0),
+            (0x52,0),(0x09,0),(0xe1,0),(0x04,0),(0x15,0),
+            (0xe1,0),(0x04,0),(0x15,0),
             (0xe1,0),(0x04,2),(0x15,2),(0x2c,0),(0x19,0),(0x35,0),
             (0x33,0),(0x33,0),(0x09,0),(0x08,0),(0x11,0),(0x06,0),(0x08,0)]
 assert presses == expected, f'unexpected keyboard presses: {presses}'
