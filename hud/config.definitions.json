@@ -1902,9 +1902,9 @@
    ],
    "Num": [
     {
-     "tap": "[",
+     "tap": "+",
      "hold": "",
-     "shifted": "{",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -1962,9 +1962,9 @@
      "type": "key"
     },
     {
-     "tap": ".",
+     "tap": "-",
      "hold": "",
-     "shifted": ">",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -2028,9 +2028,9 @@
      "type": "key"
     },
     {
-     "tap": "`",
+     "tap": "/",
      "hold": "",
-     "shifted": "~",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -2106,9 +2106,9 @@
      "type": "key"
     },
     {
-     "tap": "-",
+     "tap": ".",
      "hold": "",
-     "shifted": "_",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -3428,10 +3428,7 @@
     "Mute"
    ],
    "Num": [
-    {
-     "t": "[",
-     "s": "{"
-    },
+    "+",
     {
      "t": "7",
      "s": "&"
@@ -3450,10 +3447,7 @@
     "",
     "Tap 2×",
     "Boot 2×",
-    {
-     "t": ".",
-     "s": ">"
-    },
+    "-",
     {
      "t": "4",
      "s": "$"
@@ -3479,10 +3473,7 @@
      "t": "Hyper",
      "h": "4 mods"
     },
-    {
-     "t": "`",
-     "s": "~"
-    },
+    "/",
     {
      "t": "1",
      "s": "!"
@@ -3515,10 +3506,7 @@
      "t": "0",
      "s": ")"
     },
-    {
-     "t": "-",
-     "s": "_"
-    },
+    ".",
     "",
     {
      "t": "Num",
@@ -3767,6 +3755,10 @@
       "h": "3 mods"
      },
      "&smart_mouse": "Mouse",
+     "&numpad_plus": "+",
+     "&numpad_minus": "-",
+     "&numpad_divide": "/",
+     "&numpad_decimal": ".",
      "&leader": "Leader",
      "&leader_sft": "Shift+Leader",
      "&sys_reset": "Reset",

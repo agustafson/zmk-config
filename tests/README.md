@@ -1,6 +1,6 @@
 # Simulator regression scenarios
 
-`13_key_trial` exercises the current 13+13 trial, including its symbols, Nav, Magic Shift and Media layer route. Other fixtures describe the earlier five-column Miryoku layout and are kept as historical regression examples; several deliberately no longer match the current mapping. The tests use ZMK native_sim and cannot verify the physical keyboard or host applications.
+`13_key_trial` exercises the current 13+13 trial, including its symbols, Nav, Magic Shift and Media layer route. `num_pad` checks Num operators and effective Shift state, and runs automatically in GitHub Actions. Other fixtures describe the earlier five-column Miryoku layout and are kept as historical regression examples; several deliberately no longer match the current mapping. The tests use ZMK native_sim and cannot verify the physical keyboard or host applications.
 
 Create a separate west workspace using a copy of this repository's `config/` directory; do not initialize west at this repo root because its `zephyr/` folder is the fence module. After `west init -l config`, `west update` and `west zephyr-export`, run from that workspace's `zmk/app`, with this repository as an extra module:
 

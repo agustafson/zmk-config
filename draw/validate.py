@@ -25,6 +25,7 @@ for pos, number, shifted in [(22,'1','!'),(23,'2','@'),(24,'3','#'),
                               (1,'7','&'),(2,'8','*'),(3,'9','('),(33,'0',')')]:
     assert layers['Num'][pos] == {'t':number,'s':shifted}
 assert layers['Num'][17] == 'Shift' and layers['Num'][32]['h'] == 'Shift'
+assert [layers['Num'][i] for i in (0,10,21,34)] == ['+','-','/','.']
 assert layers['Nav'][3] == 'PgUp' and layers['Nav'][14] == 'PgDn'
 assert layers['Mouse'][3] == 'Scroll Up' and layers['Mouse'][14] == 'Scroll Down'
 assert layers['Nav'][6:9] == ['Line start','Up','Line end']

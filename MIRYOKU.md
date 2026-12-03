@@ -76,7 +76,7 @@ chord window can instead trigger the backtick shortcut.
 
 ## Num, navigation, mouse and controls
 
-Hold **right middle Space/Num** for a left-hand number pad. Its top, home and bottom rows contain 7–9, 4–6 and 1–3 on the three inner straight columns. Tap the left middle thumb for 0, left inner thumb for minus, and left home pinky for decimal point. Num lock is accessed by holding Nav and double-tapping the left bottom middle-finger key (`Lock Num 2×`). Exit a locked Num layer with its `Base 2×` key on the right top index column. This is a manual layer lock, not automatic Num Word.
+Hold **right middle Space/Num** for a left-hand number pad. Its top, home and bottom rows contain 7–9, 4–6 and 1–3 on the three inner straight columns. The pinky column is `+`, `-`, `/` from top to bottom. The left middle thumb sends `0`, and the inner thumb sends decimal point. Those four operator/decimal keys produce the same characters even if Shift is held. Num lock is accessed by holding Nav and double-tapping the left bottom middle-finger key (`Lock Num 2×`). Exit a locked Num layer with its `Base 2×` key on the right top index column. This is a manual layer lock, not automatic Num Word.
 
 The number keys are ordinary US number-row keys, so holding Shift produces the
 usual symbols: `1 !`, `2 @`, `3 #`, `4 $`, `5 %`, `6 ^`, `7 &`, `8 *`,

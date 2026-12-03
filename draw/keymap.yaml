@@ -332,8 +332,7 @@ layers:
   - Play/Pause
   - Mute
   Num:
-  - t: '['
-    s: '{'
+  - +
   - t: '7'
     s: '&'
   - t: '8'
@@ -346,8 +345,7 @@ layers:
   - ''
   - Tap 2×
   - Boot 2×
-  - t: .
-    s: '>'
+  - '-'
   - t: '4'
     s: $
   - t: '5'
@@ -363,8 +361,7 @@ layers:
   - Ctrl
   - t: Hyper
     h: 4 mods
-  - t: '`'
-    s: '~'
+  - /
   - t: '1'
     s: '!'
   - t: '2'
@@ -385,8 +382,7 @@ layers:
     type: trans
   - t: '0'
     s: )
-  - t: '-'
-    s: _
+  - .
   - ''
   - t: Num
     type: held

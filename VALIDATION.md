@@ -1,5 +1,10 @@
 # Validation
 
+## Revised Num pad, 4 December 2026
+
+- The Num layer places `+`, `-`, `/` on the pinky column and `.` on the left inner thumb. These four behaviors mask a held Shift while sending their requested symbol; the digits retain ordinary number-row Shift behavior.
+- The generated Num and all-layer diagrams and HUD definitions were checked against the keymap. `tests/num_pad` exercises the operators with and without Shift, `2` and Shift+`2`, and both Shift locations in the GitHub Actions `numpad-test` job. Refer to the Actions run for its result; the updated firmware still needs a physical keyboard trial.
+
 ## Shifted number labels, 4 December 2026
 
 - The active Num bindings use ZMK's standard `N0`–`N9` keyboard usages; the right E-position is Shift and the left Magic Shift falls through to Base. Under a US/ABC host input source those usages have the standard shifted number-row symbols.

@@ -19,8 +19,8 @@ assert [c['p'] for c in data['combos']]==[[1,2],[2,3],[6,7],[7,8],[23,24],[22,23
 # Display them explicitly, while retaining the actual tap and hold bindings.
 shifted={'Sym':{0:'{',1:'}',10:'<',11:'>',12:'?',13:':',14:'|',
                 21:'"',22:'_',23:'+',24:'~'},
-         'Num':{0:'{',1:'&',2:'*',3:'(',10:'>',11:'$',12:'%',13:'^',14:'+',
-                21:'~',22:'!',23:'@',24:'#',33:')',34:'_'}}
+         'Num':{1:'&',2:'*',3:'(',11:'$',12:'%',13:'^',14:'+',
+                22:'!',23:'@',24:'#',33:')'}}
 for layer, keys in shifted.items():
  for pos, symbol in keys.items():
   key=data['layers'][layer][pos]

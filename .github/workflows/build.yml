@@ -6,3 +6,23 @@ on:
 jobs:
   build:
     uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@4dd95d7840eb3d5a3f59bb29fbf1ab054715ef85
+  numpad-test:
+    runs-on: ubuntu-latest
+    container: zmkfirmware/zmk-build-arm:stable
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test Num layer and Shift behavior
+        shell: bash
+        run: |
+          set -eu
+          mkdir -p /tmp/totem-numtest/config
+          cp -R "$GITHUB_WORKSPACE/config/." /tmp/totem-numtest/config/
+          cd /tmp/totem-numtest
+          west init -l config
+          west update --fetch-opt=--filter=tree:0
+          west zephyr-export
+          west build -s zmk/app -d build-numtest -b native_sim//zmk_test_mock -- \
+            -DCONFIG_ASSERT=y -DZMK_CONFIG="$GITHUB_WORKSPACE/tests/num_pad" \
+            -DZMK_EXTRA_MODULES="$GITHUB_WORKSPACE"
+          build-numtest/zephyr/zmk.exe > /tmp/totem-numtest-events.log
+          python3 "$GITHUB_WORKSPACE/tests/num_pad/check_log.py" /tmp/totem-numtest-events.log

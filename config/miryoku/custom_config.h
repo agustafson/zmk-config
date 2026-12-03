@@ -72,10 +72,10 @@ U_NA, &kp RALT, &u_to_U_FUN, &u_to_U_MEDIA, U_NA, &u_out_tog, &u_bt_sel_0, &u_bt
 U_NP, U_NP, &trans, U_NA, U_NA, &kp C_STOP, &kp C_PP, &kp C_MUTE, U_NP, U_NP
 
 #define MIRYOKU_LAYER_NUM \
-&kp LBKT, &kp N7, &kp N8, &kp N9, U_NA, U_NA, &u_to_U_BASE, U_NA, &u_to_U_TAP, U_BOOT, \
-&kp DOT, &kp N4, &kp N5, &kp N6, &kp EQUAL, U_NA, &kp LGUI, &kp LSHFT, &kp LALT, &kp LCTRL, \
-&kp GRAVE, &kp N1, &kp N2, &kp N3, U_NA, U_NA, &u_to_U_NUM, &u_to_U_NAV, &kp RALT, U_NA, \
-U_NP, U_NP, &trans, &kp N0, &kp MINUS, U_NA, U_NA, U_NA, U_NP, U_NP
+&numpad_plus, &kp N7, &kp N8, &kp N9, U_NA, U_NA, &u_to_U_BASE, U_NA, &u_to_U_TAP, U_BOOT, \
+&numpad_minus, &kp N4, &kp N5, &kp N6, &kp EQUAL, U_NA, &kp LGUI, &kp LSHFT, &kp LALT, &kp LCTRL, \
+&numpad_divide, &kp N1, &kp N2, &kp N3, U_NA, U_NA, &u_to_U_NUM, &u_to_U_NAV, &kp RALT, U_NA, \
+U_NP, U_NP, &trans, &kp N0, &numpad_decimal, U_NA, U_NA, U_NA, U_NP, U_NP
 
 #define MIRYOKU_LAYER_SYM \
 &kp LBKT, &kp RBKT, &kp LPAR, &kp RPAR, U_NA, U_NA, &kp EXCL, &kp AT, &kp HASH, &kp DLLR, \

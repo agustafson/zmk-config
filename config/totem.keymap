@@ -12,6 +12,32 @@
     heartbeat-ms = <2000>;
   };
   behaviors {
+    // Keep operator output unchanged with either Shift held. PLUS still uses
+    // the US keyboard's implicit Shift internally to send '+' to the host.
+    numpad_plus: numpad_plus {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&kp PLUS>, <&kp PLUS>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+    numpad_minus: numpad_minus {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&kp MINUS>, <&kp MINUS>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+    numpad_divide: numpad_divide {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&kp SLASH>, <&kp SLASH>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+    numpad_decimal: numpad_decimal {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&kp DOT>, <&kp DOT>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
     magic_shift: magic_shift {
       compatible = "zmk,behavior-hold-tap";
       #binding-cells = <2>;

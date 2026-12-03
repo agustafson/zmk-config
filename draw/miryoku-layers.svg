@@ -835,8 +835,7 @@ text.label, text.footer { stroke: none; }
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">[</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted">{</ns0:text>
+<ns0:text x="0" y="0" class="key tap">+</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(144, 62) rotate(-4.0)" class="key keypos-1">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -882,8 +881,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(87, 168) rotate(-10.0)" class="key keypos-10">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">.</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted">&gt;</ns0:text>
+<ns0:text x="0" y="0" class="key tap">-</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(148, 118) rotate(-4.0)" class="key keypos-11">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -931,8 +929,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(97, 223) rotate(-10.0)" class="key keypos-21">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">`</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted">~</ns0:text>
+<ns0:text x="0" y="0" class="key tap">/</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(152, 174) rotate(-4.0)" class="key keypos-22">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -992,8 +989,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(381, 270) rotate(30.0)" class="key keypos-34">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">-</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted">_</ns0:text>
+<ns0:text x="0" y="0" class="key tap">.</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(470, 270) rotate(-30.0)" class="key keypos-35">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />

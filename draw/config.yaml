@@ -9,6 +9,10 @@ parse_config:
       t: Meh
       h: 3 mods
     '&smart_mouse': Mouse
+    '&numpad_plus': '+'
+    '&numpad_minus': '-'
+    '&numpad_divide': '/'
+    '&numpad_decimal': '.'
     '&leader': Leader
     '&leader_sft': Shift+Leader
     '&sys_reset': Reset
