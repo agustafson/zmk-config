@@ -17,15 +17,17 @@ assert all(len(keys)==38 for keys in data['layers'].values())
 assert [c['p'] for c in data['combos']]==[[2,3],[1,2,3]]
 # keymap-drawer does not infer US-layout shifted characters from &kp or hold-taps.
 # Display them explicitly, while retaining the actual tap and hold bindings.
-shifted={'Base':{9:'"',28:'<',29:'>',30:'?'},
-         'Num':{0:'{',1:'&',2:'*',3:'(',4:'}',10:':',11:'$',12:'%',13:'^',14:'+',
-                21:'~',22:'!',23:'@',24:'#',25:'|',32:'>',33:')',34:'_'}}
+shifted={'Sym':{0:'{',1:'}',10:'<',11:'>',12:'?',13:':',14:'|',
+                21:'"',22:'_',23:'+',24:'~'},
+         'Num':{0:'{',10:'>',14:'+',21:'~'}}
 for layer, keys in shifted.items():
  for pos, symbol in keys.items():
   key=data['layers'][layer][pos]
   data['layers'][layer][pos]={**(key if isinstance(key,dict) else {'t':key}),'s':symbol}
 data['layout']={'qmk_info_json':'draw/totem-layout.json'}
-held={'Nav':(33,'Nav'), 'Mouse':(34,'Mouse'), 'Media':(32,'Media'), 'Num':(36,'Num'), 'Sym':(35,'Sym'), 'Fun':(37,'Fun')}
+for layer in ['Button','Nav','Mouse','Media','Num','Sym','Fun']:
+ data['layers'][layer][32]={'t':'Magic','h':'Shift','s':'Caps Word','type':'trans'}
+held={'Nav':(33,'Nav'), 'Mouse':(34,'Mouse'), 'Num':(36,'Num'), 'Sym':(35,'Sym'), 'Fun':(37,'Fun')}
 for layer,(pos,name) in held.items(): data['layers'][layer][pos]={'t':name,'type':'held'}
 (root/'draw/keymap.yaml').write_text(yaml.safe_dump(data,sort_keys=False,allow_unicode=True))
 config=yaml.safe_load((root/'draw/config.yaml').read_text())

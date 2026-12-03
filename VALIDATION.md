@@ -1,5 +1,12 @@
 # Validation
 
+## 13+13 Colemak-DH trial, 3 December 2026
+
+- The left and right XIAO nRF52840 firmware compiled with the pinned ZMK, Zephyr, HUD and adaptive-key sources. The right UF2's SHA-256 matches `totem_right_colemak_only.uf2` byte for byte. The left trial is saved as `totem_left_13key_colemak_dh.uf2`; the previous swapped-thumb firmware is retained as a rollback. Firmware files are ignored by Git.
+- One ZMK native-simulator scenario checked the relocated right-hand letters, Backspace and Space, Sym comma/slash/Shift+slash/right parenthesis, Nav Page Up/Down/Up, Magic Shift repeat, one-shot Shift and double-tap Caps Word, the Fun → Media → Base route, and the existing backtick and fence chords. The keycode snapshot and an independent log check passed; the fence trigger contained no Enter. The test does not verify actual Bluetooth pairing, Raycast expansion, subjective comfort or physical timing.
+- keymap-drawer produced and checked 38-key diagrams; the four forbidden inner diagonal positions are blank on every layer. The HUD importer accepted the drawing as 38 keys and ten layers with the existing two combos. The layer-only transport remains enabled. Physical keyboard and HUD use of this new build have not yet been tested.
+- This changes the default source, but has not been pushed or checked by GitHub Actions. A push triggers the repository workflow, which builds the root configuration. The GitHub workflow result is not implied by the local builds.
+
 ## Colemak-DH restored with swapped thumbs, 21 November 2026
 
 - The left-half firmware built using the pinned ZMK and HUD sources. The previous right-half builds for Colemak-DH and QWERTY have identical hashes, so this keymap change needs only the left half flashed if the prior right firmware is installed.

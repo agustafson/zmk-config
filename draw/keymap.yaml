@@ -6,13 +6,12 @@ layers:
   - W
   - F
   - P
-  - B
-  - J
+  - ''
+  - ''
   - L
   - U
   - Y
-  - t: ''''
-    s: '"'
+  - K
   - t: A
     h: Ctrl
   - t: R
@@ -39,21 +38,17 @@ layers:
     h: Opt
   - C
   - D
-  - V
-  - K
+  - ''
+  - ''
   - H
-  - t: ','
-    s: <
-  - t: .
-    h: Opt
-    s: '>'
-  - t: /
-    h: Button
-    s: '?'
+  - J
+  - B
+  - V
   - t: Meh
     h: 3 mods
-  - t: Esc
-    h: Media
+  - t: Magic
+    h: Shift
+    s: Caps Word
   - t: Bspc
     h: Nav
   - t: Tab
@@ -110,12 +105,12 @@ layers:
   - W
   - F
   - P
-  - B
-  - J
+  - ''
+  - ''
   - L
   - U
   - Y
-  - ''''
+  - K
   - A
   - R
   - S
@@ -132,15 +127,17 @@ layers:
   - X
   - C
   - D
-  - V
-  - K
+  - ''
+  - ''
   - H
-  - ','
-  - .
-  - /
+  - J
+  - B
+  - V
   - t: Meh
     h: 3 mods
-  - Esc
+  - t: Magic
+    h: Shift
+    s: Caps Word
   - Bspc
   - Tab
   - Enter
@@ -151,8 +148,8 @@ layers:
   - Cut
   - Copy
   - Paste
-  - Redo
-  - Redo
+  - ''
+  - ''
   - Paste
   - Copy
   - Cut
@@ -174,15 +171,18 @@ layers:
   - Cut
   - Copy
   - Paste
-  - Redo
-  - Redo
+  - ''
+  - ''
   - Paste
   - Copy
   - Cut
   - Undo
   - t: Meh
     h: 3 mods
-  - Middle click
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
   - Left click
   - Right click
   - Right click
@@ -191,25 +191,24 @@ layers:
   Nav:
   - Boot 2×
   - Tap 2×
-  - ''
-  - Base 2×
   - '`'
   - PgUp
+  - ''
+  - ''
   - Line start
   - Up
   - Line end
-  - Ins
+  - Base 2×
   - Ctrl
   - Opt
   - Shift
   - Cmd
-  - ''
   - PgDn
+  - Redo
   - Left
   - Down
   - Right
-  - t: Caps Word
-    s: CAPS
+  - ''
   - t: Hyper
     h: 4 mods
   - ''
@@ -217,14 +216,17 @@ layers:
   - Lock Num 2×
   - Lock Nav 2×
   - ''
-  - Redo
+  - ''
   - Paste
   - Copy
   - Cut
   - Undo
   - t: Meh
     h: 3 mods
-  - ''
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
   - t: Nav
     type: held
   - ''
@@ -235,19 +237,19 @@ layers:
   - Boot 2×
   - Tap 2×
   - ''
-  - Base 2×
-  - ''
   - Scroll Up
+  - ''
+  - ''
   - Scroll Left
   - Mouse Up
   - Scroll Right
-  - ''
+  - Base 2×
   - Ctrl
   - Opt
   - Shift
   - Cmd
-  - ''
   - Scroll Down
+  - Redo
   - Mouse Left
   - Mouse Down
   - Mouse Right
@@ -259,14 +261,17 @@ layers:
   - Lock Sym 2×
   - Lock Mouse 2×
   - ''
-  - Redo
+  - ''
   - Paste
   - Copy
   - Cut
   - Undo
   - t: Meh
     h: 3 mods
-  - ''
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
   - ''
   - t: Mouse
     type: held
@@ -279,7 +284,7 @@ layers:
   - ''
   - Base 2×
   - ''
-  - RGB TOG
+  - ''
   - RGB EFF
   - Vol +
   - RGB HUI
@@ -289,7 +294,8 @@ layers:
   - Shift
   - Cmd
   - ''
-  - EP TOG
+  - t: OUT TOG
+    s: OUT USB
   - Prev track
   - Vol -
   - Next track
@@ -301,8 +307,7 @@ layers:
   - Lock Fun 2×
   - Lock Media 2×
   - ''
-  - t: OUT TOG
-    s: OUT USB
+  - ''
   - t: BT
     h: '0'
     s: '&u_macro_u_bt_sel_0'
@@ -317,8 +322,10 @@ layers:
     s: '&u_macro_u_bt_sel_3'
   - t: Meh
     h: 3 mods
-  - t: Media
-    type: held
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
   - ''
   - ''
   - STOP
@@ -327,27 +334,20 @@ layers:
   Num:
   - t: '['
     s: '{'
-  - t: '7'
-    s: '&'
-  - t: '8'
-    s: '*'
-  - t: '9'
-    s: (
-  - t: ']'
-    s: '}'
+  - '7'
+  - '8'
+  - '9'
+  - ''
   - ''
   - Base 2×
   - ''
   - Tap 2×
   - Boot 2×
-  - t: ;
-    s: ':'
-  - t: '4'
-    s: $
-  - t: '5'
-    s: '%'
-  - t: '6'
-    s: ^
+  - t: .
+    s: '>'
+  - '4'
+  - '5'
+  - '6'
   - t: '='
     s: +
   - ''
@@ -359,14 +359,10 @@ layers:
     h: 4 mods
   - t: '`'
     s: '~'
-  - t: '1'
-    s: '!'
-  - t: '2'
-    s: '@'
-  - t: '3'
-    s: '#'
-  - t: \
-    s: '|'
+  - '1'
+  - '2'
+  - '3'
+  - ''
   - ''
   - Lock Num 2×
   - Lock Nav 2×
@@ -374,54 +370,68 @@ layers:
   - ''
   - t: Meh
     h: 3 mods
-  - t: .
-    s: '>'
-  - t: '0'
-    s: )
-  - t: '-'
-    s: _
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
+  - '0'
+  - '-'
   - ''
   - t: Num
     type: held
   - ''
   Sym:
-  - '{'
-  - '&'
-  - '*'
+  - t: '['
+    s: '{'
+  - t: ']'
+    s: '}'
   - (
-  - '}'
+  - )
   - ''
-  - Base 2×
   - ''
-  - Tap 2×
-  - Boot 2×
-  - ':'
+  - '!'
+  - '@'
+  - '#'
   - $
+  - t: ','
+    s: <
+  - t: .
+    s: '>'
+  - t: /
+    s: '?'
+  - t: ;
+    s: ':'
+  - t: \
+    s: '|'
   - '%'
-  - ^
-  - +
-  - ''
   - Cmd
   - Shift
   - Opt
   - Ctrl
   - t: Hyper
     h: 4 mods
-  - '~'
-  - '!'
-  - '@'
-  - '#'
-  - '|'
+  - t: ''''
+    s: '"'
+  - t: '-'
+    s: _
+  - t: '='
+    s: +
+  - t: '`'
+    s: '~'
   - ''
-  - Lock Sym 2×
-  - Lock Mouse 2×
-  - Opt
   - ''
+  - ^
+  - '&'
+  - '*'
+  - +
   - t: Meh
     h: 3 mods
-  - (
-  - )
-  - _
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
+  - ''
+  - ''
   - t: Sym
     type: held
   - ''
@@ -431,7 +441,7 @@ layers:
   - F7
   - F8
   - F9
-  - '`'
+  - ''
   - ''
   - Base 2×
   - ''
@@ -455,13 +465,16 @@ layers:
   - F3
   - ''
   - ''
-  - Lock Fun 2×
+  - Vol -
+  - Mute
+  - Vol +
   - Lock Media 2×
-  - Opt
-  - ''
   - t: Meh
     h: 3 mods
-  - APP
+  - t: Magic
+    h: Shift
+    s: Caps Word
+    type: trans
   - Space
   - Tab
   - ''

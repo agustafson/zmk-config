@@ -6,10 +6,10 @@ The integration is pinned to HUD commit `ddf52fb44a29fd7de2b260a465604c016b93445
 
 ## 1. Flash the updated left half
 
-On this Mac, `~/dev/zmk-config/build/firmware/totem_left_colemak_dh_swapped_thumbs.uf2` is the locally built Colemak-DH trial with swapped Space and Backspace. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_colemak_only.uf2` is the previous Colemak-DH build with the original thumb taps; it is a rollback, not the current trial. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build now includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
+On this Mac, `~/dev/zmk-config/build/firmware/totem_left_13key_colemak_dh.uf2` is the 13+13 trial. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_colemak_dh_swapped_thumbs.uf2` is the previous layout and a rollback. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
 
 1. Connect the **left** half over USB and press its reset button twice quickly.
-2. Copy `totem_left_colemak_dh_swapped_thumbs.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
+2. Copy `totem_left_13key_colemak_dh.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
 3. After the drive disappears and the half restarts, connect the left half to the Mac and test normal typing.
 
 On this Mac, the older `totem_left_layer_hud.uf2` includes the QWERTY fallback; `totem_left_before_layer_hud.uf2` is older still and has no HUD. Both are rollback files, not the current layout. The regular `totem_left.uf2` name is used by the main build instructions and will be overwritten by a new build, so do not assume it remains a rollback. The freshly built right-hand firmware is byte-for-byte identical to the previous right-hand build in our local test, so the right half does not need reflashing. A macOS copy warning can appear when a successful UF2 write causes the drive to restart; test the keyboard rather than relying on that warning alone. See [ZMK's flash instructions](https://zmk.dev/docs/user-setup#flash-uf2-files).
@@ -53,13 +53,13 @@ The keyboard stores its layout in firmware. Once the current HUD-enabled firmwar
 ### Pair the keyboard
 
 1. Choose an unused Bluetooth profile. For example, if profile 0 is already paired with your first Mac, use profile 1 for the second Mac.
-2. Hold the left outer **Esc/Media** thumb key and tap the **comma** key on the right bottom row, then release the thumb key. This selects profile 1. In this Colemak-DH layout, the right bottom row from the inner side is `K H , . /`: `H` selects profile 0, comma selects profile 1, period selects profile 2, and slash selects profile 3.
-3. On the second Mac, open **System Settings > Bluetooth** and connect to the Totem. Type a few letters to check it works. If the left half is plugged into the first Mac, unplug it when using the second Mac over Bluetooth, or select Bluetooth output using the Media layer's `K` position.
-4. To switch back, hold Esc/Media and tap the key for the first Mac's profile, such as `H` for profile 0.
+2. Hold the right outer **Escape/Fun** thumb, double-tap the right bottom pinky key, then release the thumb. This locks the Media layer. The right bottom straight columns select profiles 0–3 from index to pinky. Tap the right bottom middle-finger key for profile 1, then double-tap the left top index key to return to Base.
+3. On the second Mac, open **System Settings > Bluetooth** and connect to the Totem. Type a few letters to check it works. If the left half is plugged into the first Mac, unplug it when using the second Mac over Bluetooth, or use the right inner home index key on Media to toggle output.
+4. To switch back, lock Media again and select the first Mac's profile, such as the right bottom index key for profile 0. Double-tap the left top index key to return to Base.
 
 Do not hold Shift while selecting a profile: Shift plus a profile key clears that profile's existing Bluetooth pairing. The first Mac's profile may not be profile 0 if you previously chose another one. See [ZMK's Bluetooth documentation](https://zmk.dev/docs/keymaps/behaviors/bluetooth) for more detail.
 
-The Totem sends Colemak-DH from its firmware. Select a standard US/ABC input source on macOS when using it; applying a Colemak input source would remap the letters. You can choose a different input source when using the MacBook's built-in keyboard.
+The Totem sends the custom Colemak-DH adaptation from its firmware. Select a standard US/ABC input source on macOS when using it; applying a Colemak input source would remap the letters. You can choose a different input source when using the MacBook's built-in keyboard.
 
 ### Install the overlay
 
@@ -81,4 +81,4 @@ Each Mac runs its own HUD and needs its own copy of the configuration. After pul
 - With the updated left half connected, hold Backspace/Nav, Enter/Sym, or Space/Num. The HUD should follow the current layer and return to Base on release. Try both USB and Bluetooth if you use both; test those paths separately.
 - If it does not follow, run `"$HOME/dev/zmk-layer-hud/bin/zmk-layer-hud" doctor` and `"$HOME/dev/zmk-layer-hud/bin/zmk-layer-hud" status`. See the [upstream troubleshooting guide](https://github.com/rafaelromao/zmk-layer-hud#troubleshooting). If Bluetooth still shows no service, forget and re-pair the keyboard as the project recommends.
 - `config.yaml` maps the ten numeric layer IDs explicitly and names `~/dev/zmk-config/draw/keymap.yaml`. If you move this repository, update both drawing paths in that config. Regenerate the drawing after a keymap change and run `"$HOME/dev/zmk-layer-hud/bin/zmk-layer-hud" sync` to refresh the HUD definitions. If firmware layer numbers change, update `layers.map` as well. The importer cannot select this repo by name because the archived alternatives contain identically named keymaps, so this setup imports the already generated drawing directly.
-- The HUD's generated `config.definitions.json` accompanies the config for a reproducible first run. Base and Num show shifted punctuation above the tap legend. There is no alphabet-switching layer; an unreachable placeholder keeps existing HUD layer numbers stable. The firmware and host component have been built or checked locally, but the updated firmware and HUD display still require testing together on the physical keyboard.
+- The HUD's generated `config.definitions.json` accompanies the config for a reproducible first run. Sym and Num show shifted punctuation above the tap legend. There is no alphabet-switching layer; an unreachable placeholder keeps existing HUD layer numbers stable. The updated firmware and HUD display still require testing together on the physical keyboard.

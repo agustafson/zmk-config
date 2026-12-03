@@ -1,10 +1,10 @@
 # Totem ZMK configurations
 
-A personal collection of ZMK layouts for a 38-key Totem-style split keyboard, used with macOS. **The root configuration is the current Miryoku-based Colemak-DH trial.** See the [layout and setup guide](MIRYOKU.md) and [typing plan](docs/typing-plan.md).
+A personal collection of ZMK layouts for a 38-key Totem-style split keyboard, used with macOS. **The root configuration is the 13+13 Colemak-DH trial.** See the [layout and setup guide](MIRYOKU.md), [research notes](docs/13-key-layout-research.md) and [typing plan](docs/typing-plan.md).
 
 | Configuration | What it is | Status |
 | --- | --- | --- |
-| [Miryoku + Colemak-DH](MIRYOKU.md) | Coordinated Nav, Mouse, Num, Sym and function layers; six thumb-layer roles; Hyper and Meh. | **Current default**; root GitHub Actions workflow builds this option. |
+| [13+13 Colemak-DH](MIRYOKU.md) | Miryoku-inspired layers, 26 letters on reachable keys and Magic Shift; Hyper and Meh. | **Current default**; root GitHub Actions workflow builds this option. |
 | [Urob-inspired](alternatives/urob/README.md) | Colemak-DH, more symbol combos, Magic Shift and automatic Num Word. | Preserved alternative; separate build needed. |
 | [Multi-alphabet v8](alternatives/v8-multialpha/GUIDE.md) | Earlier shared chassis with Colemak, Colemak-DH, Graphite and Gallium selectable at runtime. | Historical experiment; separate build needed. Its defaults and shortcuts differ from the current layout. |
 
@@ -12,15 +12,15 @@ The alternatives are source snapshots inside this repository, not independently 
 
 ## Current layout at a glance
 
-The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is Meh (Ctrl+Option+Shift). For thumbs, tap sends the named key and hold activates the layer:
+The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is Meh (Ctrl+Option+Shift). For thumbs, tap sends the named key and hold activates the layer, except Magic Shift:
 
 | Left, outer to inner | Right, inner to outer |
 | --- | --- |
-| Escape / Media | Enter / Sym |
+| Magic / Shift | Enter / Sym |
 | Backspace / Nav | Space / Num |
 | Tab / Mouse | Escape / Fun |
 
-F+P sends a backtick. W+F+P types the Raycast snippet trigger `;;fence` and does not itself send Enter. See [MIRYOKU.md](MIRYOKU.md) for configuration and testing, and [the full layer diagram](draw/miryoku-layers.png).
+Magic tap repeats a recent letter or one-shot shifts; a double-tap after a pause or nonletter starts Caps Word. F+P sends a backtick. W+F+P types the Raycast snippet trigger `;;fence` and does not itself send Enter. See [MIRYOKU.md](MIRYOKU.md) for the timing, symbol layer and controls, and [the full layer diagram](draw/miryoku-layers.png).
 
 For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hud/README.md). The firmware build includes its layer signal; the Mac app requires the documented pinned source and privacy patch.
 
@@ -28,7 +28,7 @@ For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hu
 
 These instructions are for the **default Miryoku configuration**, a Mac and a wireless Totem with a XIAO nRF52840 in each half. This config assumes the original Totem matrix and left-central wiring; the controller model is confirmed, but the purchased board's wiring has not yet been verified. Check the seller's wiring or source against `config/boards/shields/totem/` before flashing.
 
-The left and right halves use **different firmware files**. For the Colemak-DH trial, the locally built right file matches the previous right firmware byte for byte, so only the left half needs reflashing if the previous build is already installed. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
+The left and right halves use **different firmware files**. For the 13+13 trial, the locally built right file matches the previous right firmware byte for byte, so only the left half needs reflashing if the previous build is already installed. The experimental left file on this Mac is `build/firmware/totem_left_13key_colemak_dh.uf2`; the previous `totem_left_colemak_dh_swapped_thumbs.uf2` is a rollback. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
 
 ### Build locally with Docker
 
@@ -71,7 +71,7 @@ When the build succeeds, Finder opens a folder containing `totem_left.uf2` and `
 4. Connect the **right** half separately. Double-press its reset button, then copy `totem_right.uf2` to the new bootloader drive. Wait for it to disappear and restart.
 5. Power both halves. Connect the left half by USB and try keys on both halves in a scratch text field. The left is the central half for this config; the right half communicates with it wirelessly. If they do not connect, reset both halves at about the same time and allow a few seconds. Then test Bluetooth if desired.
 
-Use the macOS **U.S. or ABC** input source when testing: the firmware produces Colemak-DH. First try the basic letters, thumb keys, Nav and Backspace; the layout and timing are not yet verified on this particular board. If no bootloader drive appears, try a known data-capable cable and double-press reset again. See [ZMK's flashing instructions](https://zmk.dev/docs/user-setup#flash-uf2-files) and [connection troubleshooting](https://zmk.dev/docs/troubleshooting/connection-issues) if needed. A settings-reset firmware erases stored settings and Bluetooth pairings, so follow that troubleshooting procedure only if required.
+Use the macOS **U.S. or ABC** input source when testing: the firmware produces the custom Colemak-DH adaptation. First try the basic letters, thumb keys, Sym, Nav and Magic Shift; the new layout and timing have not yet been verified on the physical board. If no bootloader drive appears, try a known data-capable cable and double-press reset again. See [ZMK's flashing instructions](https://zmk.dev/docs/user-setup#flash-uf2-files) and [connection troubleshooting](https://zmk.dev/docs/troubleshooting/connection-issues) if needed. A settings-reset firmware erases stored settings and Bluetooth pairings, so follow that troubleshooting procedure only if required.
 
 ### Build later with GitHub Actions
 

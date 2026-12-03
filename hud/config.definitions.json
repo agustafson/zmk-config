@@ -316,13 +316,13 @@
      "type": "key"
     },
     {
-     "tap": "B",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "J",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -346,9 +346,9 @@
      "type": "key"
     },
     {
-     "tap": "'",
+     "tap": "K",
      "hold": "",
-     "shifted": "\"",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -442,13 +442,13 @@
      "type": "key"
     },
     {
-     "tap": "V",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "K",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -460,21 +460,21 @@
      "type": "key"
     },
     {
-     "tap": ",",
+     "tap": "J",
      "hold": "",
-     "shifted": "<",
+     "shifted": "",
      "type": "key"
     },
     {
-     "tap": ".",
-     "hold": "Opt",
-     "shifted": ">",
+     "tap": "B",
+     "hold": "",
+     "shifted": "",
      "type": "key"
     },
     {
-     "tap": "/",
-     "hold": "Button",
-     "shifted": "?",
+     "tap": "V",
+     "hold": "",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -484,9 +484,9 @@
      "type": "key"
     },
     {
-     "tap": "Esc",
-     "hold": "Media",
-     "shifted": "",
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
      "type": "key"
     },
     {
@@ -776,13 +776,13 @@
      "type": "key"
     },
     {
-     "tap": "B",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "J",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -806,7 +806,7 @@
      "type": "key"
     },
     {
-     "tap": "'",
+     "tap": "K",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -902,13 +902,13 @@
      "type": "key"
     },
     {
-     "tap": "V",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "K",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -920,19 +920,19 @@
      "type": "key"
     },
     {
-     "tap": ",",
+     "tap": "J",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": ".",
+     "tap": "B",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "/",
+     "tap": "V",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -944,9 +944,9 @@
      "type": "key"
     },
     {
-     "tap": "Esc",
-     "hold": "",
-     "shifted": "",
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
      "type": "key"
     },
     {
@@ -1006,13 +1006,13 @@
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1132,13 +1132,13 @@
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1174,10 +1174,10 @@
      "type": "key"
     },
     {
-     "tap": "Middle click",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "Left click",
@@ -1224,18 +1224,6 @@
      "type": "key"
     },
     {
-     "tap": "",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "Base 2×",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
      "tap": "`",
      "hold": "",
      "shifted": "",
@@ -1243,6 +1231,18 @@
     },
     {
      "tap": "PgUp",
+     "hold": "",
+     "shifted": "",
+     "type": "key"
+    },
+    {
+     "tap": "",
+     "hold": "",
+     "shifted": "",
+     "type": "key"
+    },
+    {
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1266,7 +1266,7 @@
      "type": "key"
     },
     {
-     "tap": "Ins",
+     "tap": "Base 2×",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1296,13 +1296,13 @@
      "type": "key"
     },
     {
-     "tap": "",
+     "tap": "PgDn",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "PgDn",
+     "tap": "Redo",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1326,9 +1326,9 @@
      "type": "key"
     },
     {
-     "tap": "Caps Word",
+     "tap": "",
      "hold": "",
-     "shifted": "CAPS",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -1368,7 +1368,7 @@
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1404,10 +1404,10 @@
      "type": "key"
     },
     {
-     "tap": "",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "Nav",
@@ -1460,7 +1460,7 @@
      "type": "key"
     },
     {
-     "tap": "Base 2×",
+     "tap": "Scroll Up",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1472,7 +1472,7 @@
      "type": "key"
     },
     {
-     "tap": "Scroll Up",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1496,7 +1496,7 @@
      "type": "key"
     },
     {
-     "tap": "",
+     "tap": "Base 2×",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1526,13 +1526,13 @@
      "type": "key"
     },
     {
-     "tap": "",
+     "tap": "Scroll Down",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Scroll Down",
+     "tap": "Redo",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1598,7 +1598,7 @@
      "type": "key"
     },
     {
-     "tap": "Redo",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1634,10 +1634,10 @@
      "type": "key"
     },
     {
-     "tap": "",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "",
@@ -1702,7 +1702,7 @@
      "type": "key"
     },
     {
-     "tap": "RGB TOG",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1762,9 +1762,9 @@
      "type": "key"
     },
     {
-     "tap": "EP TOG",
+     "tap": "OUT TOG",
      "hold": "",
-     "shifted": "",
+     "shifted": "OUT USB",
      "type": "key"
     },
     {
@@ -1828,9 +1828,9 @@
      "type": "key"
     },
     {
-     "tap": "OUT TOG",
+     "tap": "",
      "hold": "",
-     "shifted": "OUT USB",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -1864,10 +1864,10 @@
      "type": "key"
     },
     {
-     "tap": "Media",
-     "hold": "",
-     "shifted": "",
-     "type": "held"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "",
@@ -1910,25 +1910,25 @@
     {
      "tap": "7",
      "hold": "",
-     "shifted": "&",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "8",
      "hold": "",
-     "shifted": "*",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "9",
      "hold": "",
-     "shifted": "(",
+     "shifted": "",
      "type": "key"
     },
     {
-     "tap": "]",
+     "tap": "",
      "hold": "",
-     "shifted": "}",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -1962,27 +1962,27 @@
      "type": "key"
     },
     {
-     "tap": ";",
+     "tap": ".",
      "hold": "",
-     "shifted": ":",
+     "shifted": ">",
      "type": "key"
     },
     {
      "tap": "4",
      "hold": "",
-     "shifted": "$",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "5",
      "hold": "",
-     "shifted": "%",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "6",
      "hold": "",
-     "shifted": "^",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -2036,25 +2036,25 @@
     {
      "tap": "1",
      "hold": "",
-     "shifted": "!",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "2",
      "hold": "",
-     "shifted": "@",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "3",
      "hold": "",
-     "shifted": "#",
+     "shifted": "",
      "type": "key"
     },
     {
-     "tap": "\\",
+     "tap": "",
      "hold": "",
-     "shifted": "|",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -2094,21 +2094,21 @@
      "type": "key"
     },
     {
-     "tap": ".",
-     "hold": "",
-     "shifted": ">",
-     "type": "key"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "0",
      "hold": "",
-     "shifted": ")",
+     "shifted": "",
      "type": "key"
     },
     {
      "tap": "-",
      "hold": "",
-     "shifted": "_",
+     "shifted": "",
      "type": "key"
     },
     {
@@ -2132,21 +2132,15 @@
    ],
    "Sym": [
     {
-     "tap": "{",
+     "tap": "[",
      "hold": "",
-     "shifted": "",
+     "shifted": "{",
      "type": "key"
     },
     {
-     "tap": "&",
+     "tap": "]",
      "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "*",
-     "hold": "",
-     "shifted": "",
+     "shifted": "}",
      "type": "key"
     },
     {
@@ -2156,7 +2150,7 @@
      "type": "key"
     },
     {
-     "tap": "}",
+     "tap": ")",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2168,31 +2162,25 @@
      "type": "key"
     },
     {
-     "tap": "Base 2×",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
      "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Tap 2×",
+     "tap": "!",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Boot 2×",
+     "tap": "@",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": ":",
+     "tap": "#",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2204,25 +2192,37 @@
      "type": "key"
     },
     {
+     "tap": ",",
+     "hold": "",
+     "shifted": "<",
+     "type": "key"
+    },
+    {
+     "tap": ".",
+     "hold": "",
+     "shifted": ">",
+     "type": "key"
+    },
+    {
+     "tap": "/",
+     "hold": "",
+     "shifted": "?",
+     "type": "key"
+    },
+    {
+     "tap": ";",
+     "hold": "",
+     "shifted": ":",
+     "type": "key"
+    },
+    {
+     "tap": "\\",
+     "hold": "",
+     "shifted": "|",
+     "type": "key"
+    },
+    {
      "tap": "%",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "^",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "+",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2258,31 +2258,31 @@
      "type": "key"
     },
     {
-     "tap": "~",
+     "tap": "'",
      "hold": "",
-     "shifted": "",
+     "shifted": "\"",
      "type": "key"
     },
     {
-     "tap": "!",
+     "tap": "-",
      "hold": "",
-     "shifted": "",
+     "shifted": "_",
      "type": "key"
     },
     {
-     "tap": "@",
+     "tap": "=",
      "hold": "",
-     "shifted": "",
+     "shifted": "+",
      "type": "key"
     },
     {
-     "tap": "#",
+     "tap": "`",
      "hold": "",
-     "shifted": "",
+     "shifted": "~",
      "type": "key"
     },
     {
-     "tap": "|",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2294,25 +2294,25 @@
      "type": "key"
     },
     {
-     "tap": "Lock Sym 2×",
+     "tap": "^",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Lock Mouse 2×",
+     "tap": "&",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Opt",
+     "tap": "*",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "",
+     "tap": "+",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2324,19 +2324,19 @@
      "type": "key"
     },
     {
-     "tap": "(",
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
+    },
+    {
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": ")",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "_",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2386,7 +2386,7 @@
      "type": "key"
     },
     {
-     "tap": "`",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2524,7 +2524,19 @@
      "type": "key"
     },
     {
-     "tap": "Lock Fun 2×",
+     "tap": "Vol -",
+     "hold": "",
+     "shifted": "",
+     "type": "key"
+    },
+    {
+     "tap": "Mute",
+     "hold": "",
+     "shifted": "",
+     "type": "key"
+    },
+    {
+     "tap": "Vol +",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2536,28 +2548,16 @@
      "type": "key"
     },
     {
-     "tap": "Opt",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
-     "tap": "",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
-    },
-    {
      "tap": "Meh",
      "hold": "3 mods",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "APP",
-     "hold": "",
-     "shifted": "",
-     "type": "key"
+     "tap": "Magic",
+     "hold": "Shift",
+     "shifted": "Caps Word",
+     "type": "trans"
     },
     {
      "tap": "Space",
@@ -2919,15 +2919,12 @@
     "W",
     "F",
     "P",
-    "B",
-    "J",
+    "",
+    "",
     "L",
     "U",
     "Y",
-    {
-     "t": "'",
-     "s": "\""
-    },
+    "K",
     {
      "t": "A",
      "h": "Ctrl"
@@ -2976,30 +2973,20 @@
     },
     "C",
     "D",
-    "V",
-    "K",
+    "",
+    "",
     "H",
-    {
-     "t": ",",
-     "s": "<"
-    },
-    {
-     "t": ".",
-     "h": "Opt",
-     "s": ">"
-    },
-    {
-     "t": "/",
-     "h": "Button",
-     "s": "?"
-    },
+    "J",
+    "B",
+    "V",
     {
      "t": "Meh",
      "h": "3 mods"
     },
     {
-     "t": "Esc",
-     "h": "Media"
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word"
     },
     {
      "t": "Bspc",
@@ -3073,12 +3060,12 @@
     "W",
     "F",
     "P",
-    "B",
-    "J",
+    "",
+    "",
     "L",
     "U",
     "Y",
-    "'",
+    "K",
     "A",
     "R",
     "S",
@@ -3097,17 +3084,21 @@
     "X",
     "C",
     "D",
-    "V",
-    "K",
+    "",
+    "",
     "H",
-    ",",
-    ".",
-    "/",
+    "J",
+    "B",
+    "V",
     {
      "t": "Meh",
      "h": "3 mods"
     },
-    "Esc",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word"
+    },
     "Bspc",
     "Tab",
     "Enter",
@@ -3119,8 +3110,8 @@
     "Cut",
     "Copy",
     "Paste",
-    "Redo",
-    "Redo",
+    "",
+    "",
     "Paste",
     "Copy",
     "Cut",
@@ -3146,8 +3137,8 @@
     "Cut",
     "Copy",
     "Paste",
-    "Redo",
-    "Redo",
+    "",
+    "",
     "Paste",
     "Copy",
     "Cut",
@@ -3156,7 +3147,12 @@
      "t": "Meh",
      "h": "3 mods"
     },
-    "Middle click",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
+    },
     "Left click",
     "Right click",
     "Right click",
@@ -3166,27 +3162,24 @@
    "Nav": [
     "Boot 2×",
     "Tap 2×",
-    "",
-    "Base 2×",
     "`",
     "PgUp",
+    "",
+    "",
     "Line start",
     "Up",
     "Line end",
-    "Ins",
+    "Base 2×",
     "Ctrl",
     "Opt",
     "Shift",
     "Cmd",
-    "",
     "PgDn",
+    "Redo",
     "Left",
     "Down",
     "Right",
-    {
-     "t": "Caps Word",
-     "s": "CAPS"
-    },
+    "",
     {
      "t": "Hyper",
      "h": "4 mods"
@@ -3196,7 +3189,7 @@
     "Lock Num 2×",
     "Lock Nav 2×",
     "",
-    "Redo",
+    "",
     "Paste",
     "Copy",
     "Cut",
@@ -3205,7 +3198,12 @@
      "t": "Meh",
      "h": "3 mods"
     },
-    "",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
+    },
     {
      "t": "Nav",
      "type": "held"
@@ -3219,19 +3217,19 @@
     "Boot 2×",
     "Tap 2×",
     "",
-    "Base 2×",
-    "",
     "Scroll Up",
+    "",
+    "",
     "Scroll Left",
     "Mouse Up",
     "Scroll Right",
-    "",
+    "Base 2×",
     "Ctrl",
     "Opt",
     "Shift",
     "Cmd",
-    "",
     "Scroll Down",
+    "Redo",
     "Mouse Left",
     "Mouse Down",
     "Mouse Right",
@@ -3245,7 +3243,7 @@
     "Lock Sym 2×",
     "Lock Mouse 2×",
     "",
-    "Redo",
+    "",
     "Paste",
     "Copy",
     "Cut",
@@ -3254,7 +3252,12 @@
      "t": "Meh",
      "h": "3 mods"
     },
-    "",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
+    },
     "",
     {
      "t": "Mouse",
@@ -3270,7 +3273,7 @@
     "",
     "Base 2×",
     "",
-    "RGB TOG",
+    "",
     "RGB EFF",
     "Vol +",
     "RGB HUI",
@@ -3280,7 +3283,10 @@
     "Shift",
     "Cmd",
     "",
-    "EP TOG",
+    {
+     "t": "OUT TOG",
+     "s": "OUT USB"
+    },
     "Prev track",
     "Vol -",
     "Next track",
@@ -3294,10 +3300,7 @@
     "Lock Fun 2×",
     "Lock Media 2×",
     "",
-    {
-     "t": "OUT TOG",
-     "s": "OUT USB"
-    },
+    "",
     {
      "t": "BT",
      "h": "0",
@@ -3323,8 +3326,10 @@
      "h": "3 mods"
     },
     {
-     "t": "Media",
-     "type": "held"
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
     },
     "",
     "",
@@ -3337,43 +3342,22 @@
      "t": "[",
      "s": "{"
     },
-    {
-     "t": "7",
-     "s": "&"
-    },
-    {
-     "t": "8",
-     "s": "*"
-    },
-    {
-     "t": "9",
-     "s": "("
-    },
-    {
-     "t": "]",
-     "s": "}"
-    },
+    "7",
+    "8",
+    "9",
+    "",
     "",
     "Base 2×",
     "",
     "Tap 2×",
     "Boot 2×",
     {
-     "t": ";",
-     "s": ":"
+     "t": ".",
+     "s": ">"
     },
-    {
-     "t": "4",
-     "s": "$"
-    },
-    {
-     "t": "5",
-     "s": "%"
-    },
-    {
-     "t": "6",
-     "s": "^"
-    },
+    "4",
+    "5",
+    "6",
     {
      "t": "=",
      "s": "+"
@@ -3391,22 +3375,10 @@
      "t": "`",
      "s": "~"
     },
-    {
-     "t": "1",
-     "s": "!"
-    },
-    {
-     "t": "2",
-     "s": "@"
-    },
-    {
-     "t": "3",
-     "s": "#"
-    },
-    {
-     "t": "\\",
-     "s": "|"
-    },
+    "1",
+    "2",
+    "3",
+    "",
     "",
     "Lock Num 2×",
     "Lock Nav 2×",
@@ -3417,17 +3389,13 @@
      "h": "3 mods"
     },
     {
-     "t": ".",
-     "s": ">"
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
     },
-    {
-     "t": "0",
-     "s": ")"
-    },
-    {
-     "t": "-",
-     "s": "_"
-    },
+    "0",
+    "-",
     "",
     {
      "t": "Num",
@@ -3436,22 +3404,43 @@
     ""
    ],
    "Sym": [
-    "{",
-    "&",
-    "*",
+    {
+     "t": "[",
+     "s": "{"
+    },
+    {
+     "t": "]",
+     "s": "}"
+    },
     "(",
-    "}",
+    ")",
     "",
-    "Base 2×",
     "",
-    "Tap 2×",
-    "Boot 2×",
-    ":",
+    "!",
+    "@",
+    "#",
     "$",
+    {
+     "t": ",",
+     "s": "<"
+    },
+    {
+     "t": ".",
+     "s": ">"
+    },
+    {
+     "t": "/",
+     "s": "?"
+    },
+    {
+     "t": ";",
+     "s": ":"
+    },
+    {
+     "t": "\\",
+     "s": "|"
+    },
     "%",
-    "^",
-    "+",
-    "",
     "Cmd",
     "Shift",
     "Opt",
@@ -3460,23 +3449,40 @@
      "t": "Hyper",
      "h": "4 mods"
     },
-    "~",
-    "!",
-    "@",
-    "#",
-    "|",
+    {
+     "t": "'",
+     "s": "\""
+    },
+    {
+     "t": "-",
+     "s": "_"
+    },
+    {
+     "t": "=",
+     "s": "+"
+    },
+    {
+     "t": "`",
+     "s": "~"
+    },
     "",
-    "Lock Sym 2×",
-    "Lock Mouse 2×",
-    "Opt",
     "",
+    "^",
+    "&",
+    "*",
+    "+",
     {
      "t": "Meh",
      "h": "3 mods"
     },
-    "(",
-    ")",
-    "_",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
+    },
+    "",
+    "",
     {
      "t": "Sym",
      "type": "held"
@@ -3489,7 +3495,7 @@
     "F7",
     "F8",
     "F9",
-    "`",
+    "",
     "",
     "Base 2×",
     "",
@@ -3515,15 +3521,20 @@
     "F3",
     "",
     "",
-    "Lock Fun 2×",
+    "Vol -",
+    "Mute",
+    "Vol +",
     "Lock Media 2×",
-    "Opt",
-    "",
     {
      "t": "Meh",
      "h": "3 mods"
     },
-    "APP",
+    {
+     "t": "Magic",
+     "h": "Shift",
+     "s": "Caps Word",
+     "type": "trans"
+    },
     "Space",
     "Tab",
     "",

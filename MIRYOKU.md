@@ -1,94 +1,65 @@
-# Miryoku Totem for macOS — trial draft
+# Totem 13+13 Colemak-DH trial
 
-A Miryoku-based ZMK configuration for the 38-key Totem. The urob-inspired alternative is preserved separately in `alternatives/urob/`. The purpose is to experience Miryoku's coordinated layers, mouse controls and clipboard while retaining the most important requested Mac and coding changes.
-
-## Thumb and number-layer decisions
-
-This trial uses Miryoku's six thumb tap/layer roles. The unused Delete tap has been changed to a second Escape. **Magic Shift and automatic Num Word are not implemented in this trial**: keeping the Miryoku thumb roles leaves no spare thumb for the former, and the Num thumb now taps Space. As selected for this trial, Miryoku's double-tap layer lock is available for longer numeric entry, but it is not Num Word and does not exit automatically. These choices can be revisited after trying the layout.
-
-## Assumed hardware and Mac
-
-The local shield assumes a wireless GEIGEIGEIST Totem with a Seeed XIAO nRF52840 on each half, left central, and original matrix/pins. You confirmed the Seeed Studio XIAO BLE/nRF52840 controller; the Totem+ matrix and pin wiring have not been independently verified, and this build has not been tested on the physical keyboard. The keyboard emits Colemak-DH directly: use the macOS U.S. or ABC input source while using it. Set your preferred source separately for the MacBook's built-in keyboard.
-
-## Base and thumb roles
-
-Colemak-DH letters; the modifiers use the previously preferred order, outside to inside **Ctrl, Option, Shift, Command**, mirrored between hands. The additional left pinky is Hyper (Ctrl+Option+Shift+Cmd) and the right is Meh (Ctrl+Option+Shift).
-
-Left thumbs, outside to inside:
-
-| Tap | Hold |
-|---|---|
-| Escape | Media |
-| Backspace | Nav |
-| Tab | Mouse |
-
-Right thumbs, inside to outside:
-
-| Tap | Hold |
-|---|---|
-| Enter | Sym |
-| Space | Num |
-| Escape | Fun |
-
-Space and Backspace use opposite hands from stock Miryoku; Nav and Num remain on their existing physical thumb positions. While Nav is held, the right middle thumb still sends Backspace as an editing key; the thumb swaps apply to Base and Tap. In the default stock Miryoku, the right outer tap is Delete; it is Escape here. The two Escape thumb keys are deliberate duplicates for this trial. Holding a thumb typically activates the layer after the tapping term; these starting timings require physical testing.
-
-## Coherent layer relationships
-
-- **Nav and Mouse:** right-hand arrows and pointer movement use the same inverted-T positions. Page Up/Down are on the inner index column; vertical scrolling uses those same positions on Mouse. Clipboard keys, including Undo and Redo, occupy the right-hand bottom row on both layers. Mouse buttons are the right thumbs while Mouse is active. Media also follows the Miryoku Inverted-T arrangement.
-- **Num and Fun:** F7–F9, F4–F6 and F1–F3 follow the same positions as 7–9, 4–6 and 1–3.
-- **Sym:** many symbols are in the positions associated with their shifted U.S. number keys, with parentheses and underscore on the left thumbs.
-- **Mac clipboard:** Undo Cmd+Z, Redo Cmd+Shift+Z, Cut Cmd+X, Copy Cmd+C and Paste Cmd+V. Nav line-start/line-end keys send Cmd+Left/Right. Behavior can differ in terminal programs and individual applications.
-
-On Nav, the right-hand keys are arranged as follows, from the inner index column toward the pinky:
+This is a custom Colemak-DH adaptation on a Miryoku-inspired 38-key Totem. It uses exactly 13 letter positions per hand: four straight finger columns and one extra index-finger key on each home row. The inner top and bottom index positions are disabled on **every** layer. The two far-pinky Hyper and Meh keys remain available as optional exceptions.
 
 ```text
-PgUp   Line start   Up     Line end   Insert
-PgDn   Left         Down   Right      Caps Word
-Redo   Paste        Copy   Cut        Undo
+Left:                         Right:
+ Q   W   F   P   ·             ·   L   U   Y   K
+ A   R   S   T   G             M   N   E   I   O
+ Z   X   C   D   ·             ·   H   J   B   V
 ```
 
-This follows Miryoku Inverted-T, except that Page Up/Down exchange places with Insert and Caps Word. Caps Word capitalizes identifiers; it is not a Caps Lock toggle. Line start/end retain this Mac configuration's Cmd+Left/Right shortcuts. `MIRYOKU_NAV_INVERTEDT` records the selected variant; the custom layer definitions implement these preferences and the matching mouse alignment.
+Compared with your previous Totem Colemak-DH layout, B and V move to the right, and J and K fill the right-hand straight columns. The other 22 letters retain their physical positions. The home-row holds are **Ctrl, Option, Shift, Command** from the outside towards the centre, mirrored across the hands. Select the **U.S. or ABC** macOS input source: the keyboard sends the new letters itself.
 
-Holding the right Space thumb gives the Num layer. To lock Num for repeated input, hold Nav (left Backspace) and double-tap the left bottom-row middle position, labelled `Lock Num 2×` in the diagram; this invokes Miryoku's `to` layer behavior. To leave a locked layer, use its `Base 2×` action. Locking is not automatic Num Word; test cancellation before relying on it.
+## Thumbs and Magic Shift
 
-## Backtick and fence
+| Left, outside to inside | Tap | Hold |
+| --- | --- | --- |
+| Outer | Magic: repeat a recent letter, otherwise one-shot Shift | Shift |
+| Middle | Backspace | Nav |
+| Inner | Tab | Mouse |
 
-- **F+P:** backtick on Base. For Cmd+backtick, hold the right home-row N/Cmd and use the chord with your left hand. The keys must arrive within 50 ms.
-- **W+F+P:** Raycast fence on Base, also 50 ms. It overlaps F+P; test recognition and timing.
-- **Nav:** hold the left Backspace/Nav thumb, then press the left inner index top key (B position) for backtick.
-- **Fun:** hold the right outer thumb; the left inner index top key is backtick, the matching home key invokes the Raycast fence, and the bottom key is empty. These replace Print Screen, Scroll Lock and Pause/Break. Insert is on the Nav right pinky top key.
+| Right, inside to outside | Tap | Hold |
+| --- | --- | --- |
+| Inner | Enter | Sym |
+| Middle | Space | Num |
+| Outer | Escape | Fun |
 
-The fence behavior types the Raycast trigger `;;fence`; it does **not** send Enter. Import `raycast-code-fence.json` using Raycast's Import Snippets action. Expansion and multiline insertion depend on Raycast and the host application; test in a safe unsent field in each desktop/browser and terminal workflow. Without an active Raycast snippet the trigger text remains literal.
+The left outer key replaces Escape/Media; Escape remains on the right outer thumb. Magic Shift follows the earlier urob-inspired behavior: a tap within 1,200 ms of an unmodified letter repeats it; otherwise it makes the next key shifted. After a pause or nonletter, double-tap to start Caps Word; tapping while Shift is active also starts it. Immediately after a letter, the repeat rule can take precedence, so do not assume every double-tap starts Caps Word. Caps Word continues over letters and ends on Space and many punctuation keys. Hold the key for ordinary Shift. One-shot Shift expires after 900 ms. These are initial timings and need a physical trial. A tap shortly after a letter repeats the letter, so use a hold for immediate capitalization if that is not what you want.
 
-## Frequently missed symbols
+Magic Shift is transparent through the active layers, so you can hold it and the Sym thumb together. The right middle thumb sends Backspace while Nav is held, as in the previous configuration. The left and right far-pinky keys send Hyper (Cmd+Ctrl+Option+Shift) and Meh (Ctrl+Option+Shift), useful for Homerow.
 
-- `?`: hold the left home-row `S` key for Shift, then tap the right-hand `/` key on the bottom row, beside the outer Meh key. Holding `/` instead activates the Button layer.
-- `)`: hold the right inner Enter/Sym thumb, then tap the left middle Backspace/Nav thumb. That position sends `)` on the Sym layer.
-- `<`, `>` and `"`: hold Shift and tap `,`, `.` and `'` respectively. The diagram and HUD now show these shifted symbols above their base keys. This assumes a macOS U.S. or ABC input source.
+## Symbol layer
 
-## Diagrams
+Hold the **right inner Enter/Sym thumb**. The left-hand keys below are shown in their physical positions; shifted characters are shown after a slash. Shift can come from the Magic Shift thumb or an available Shift modifier.
 
-- [Nav and Mouse side-by-side](draw/miryoku-nav-mouse.png)
-- [Base](draw/miryoku-base.png)
-- [All working layers](draw/miryoku-layers.png)
-
-The diagrams are generated from `config/totem.keymap` and the included Miryoku source with keymap-drawer. Green marks the thumb held for the displayed layer. The Base diagram omits combo overlays; F+P and W+F+P are described above.
-
-To regenerate with Python 3 and Cairo:
-
-```sh
-python3 -m venv .venv
-.venv/bin/pip install -r draw/requirements.txt
-.venv/bin/python draw/render.py
-.venv/bin/python draw/validate.py
+```text
+ [ / {    ] / }    (        )       ·
+ , / <    . / >    / / ?    ; / :   \ / |
+ ' / "    - / _    = / +    ` / ~   ·
 ```
 
-## Implementation notes
+The parentheses are sent as shifted US number keycodes; applying Shift again does not turn them into angle brackets. For `<` and `>`, use Shift with comma and period. For `?`, use Shift with slash. On the right half, Sym also has `! @ # $` across the usable top row, `%` on the inner home key, and `^ & * +` across the usable bottom row; the right home modifiers remain available. These right-hand symbols take the same hand as the Sym thumb, so test whether they are comfortable.
 
-Miryoku ZMK is vendored from upstream commit `559aa4beae75cb3206ab411b7da2adb9665c6896`. Personal layer overrides live in `config/miryoku/custom_config.h`; the exact switch mapping and chord behaviors are in `config/totem.keymap`. ZMK and Zephyr are pinned in `config/west.yml`. The custom root ZMK module (`zephyr/`, `src/` and `dts/`) supplies the fence behavior.
+F+P on Base still sends backtick, and W+F+P sends the existing Raycast fence trigger. Both use a 50 ms chord window. The fence types `;;fence` and **does not send Enter**; expansion requires the imported `raycast-code-fence.json` snippet in Raycast. Test in an unsent field, including terminal agents, because applications can interpret snippet expansion differently. The fence is also on Fun + the left inner home index key. A plain backtick is also on Sym + the left bottom index key and Nav + the left top middle-finger key.
 
-The main alphabet, modifiers and layer mapping are intended to be understandable and editable through normal ZMK source. This is not an Oryx import. GitHub Actions builds both halves when changes are pushed. For a local west workspace, copy `config/` into a **separate** workspace before `west init -l config`; the repo's `zephyr/` folder contains the custom ZMK module.
+Additional punctuation combos are **ideas for a later trial**, not active: possible top-row W+F for comma and F+P for period would replace the current F+P backtick chord, and the overlapping W+F+P fence must be evaluated as a group. Letter-pair collisions, rolling across chords, Shift and timing all need testing; avoid promising accidental-trigger-free typing.
 
-There is no alphabet-switching layer or shortcut. An unreachable `Unused` placeholder preserves the other layers' numeric IDs for the HUD; it has no typing bindings, though the two outer pinky switches still map to Hyper and Meh. The plain Colemak-DH Tap layer remains available through a guarded double tap; it removes dual-function holds and can require a keyboard reset to return to Base. Bootloader access requires a guarded double tap in this configuration.
+## Num, navigation, mouse and controls
 
-See `VALIDATION.md` for tested and untested behavior. Original sources: https://github.com/manna-harbour/miryoku and https://github.com/manna-harbour/miryoku_zmk.
+Hold **right middle Space/Num** for a left-hand number pad. Its top, home and bottom rows contain 7–9, 4–6 and 1–3 on the three inner straight columns. Tap the left middle thumb for 0, left inner thumb for minus, and left home pinky for decimal point. Num lock is accessed by holding Nav and double-tapping the left bottom middle-finger key (`Lock Num 2×`). Exit a locked Num layer with its `Base 2×` key on the right top index column. This is a manual layer lock, not automatic Num Word.
+
+Hold **left middle Backspace/Nav** for the inverted-T arrows on the right. On the left hand, Page Up is the top index column and Page Down is the inner home index key. On Mouse, scroll Up/Down occupy those same positions. Nav and Mouse keep Paste, Copy, Cut and Undo on the right bottom straight columns, with Redo on the right inner home key. Nav line start/end send Cmd+Left/Right. On Mouse the right thumbs perform right, left and middle click.
+
+Hold **right outer Escape/Fun** for F1–F12 on the left in a numpad-like arrangement. Right bottom index, middle and ring keys are Volume Down, Mute and Volume Up. For rarely used Bluetooth settings: while holding Fun, double-tap the right bottom pinky key (`Lock Media 2×`), then release Fun. On Media, the right bottom straight columns select Bluetooth profiles 0, 1, 2 and 3, from index to pinky; **Shift plus a profile clears its pairing**. The right inner home key toggles USB/Bluetooth output. Double-tap the left top index key (`Base 2×`) to leave Media. Confirm this route in a safe scratch session before relying on it to switch Macs.
+
+## Diagrams and builds
+
+- [Base layout](draw/miryoku-base.png)
+- [All layers](draw/miryoku-layers.png)
+- [Nav and Mouse together](draw/miryoku-nav-mouse.png)
+- [Research notes and standard-Colemak comparison](docs/13-key-layout-research.md)
+- [Build and flash instructions](README.md#build-and-flash-the-totem)
+- [HUD setup and refresh](hud/README.md)
+
+The configuration uses pinned ZMK and Zephyr, the HUD module, and the pinned urob `zmk-adaptive-key` module. The custom fence code is in this repository. The root GitHub Actions workflow builds the root configuration after it is pushed; the firmware artifacts are not themselves committed. The previous local Colemak-DH UF2 remains available for rollback. See [VALIDATION.md](VALIDATION.md) for what was actually tested. Firmware simulation does not prove physical comfort, timing or Raycast behavior.

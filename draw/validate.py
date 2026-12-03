@@ -1,30 +1,32 @@
 #!/usr/bin/env python3
-"""Check important relationships in the keymap-drawer parse output."""
+"""Check the physical layout and important relationships in the drawing."""
 from pathlib import Path
 import yaml
 
-root = Path(__file__).resolve().parents[1]
-data = yaml.safe_load((root / 'draw/keymap.yaml').read_text())
+data = yaml.safe_load((Path(__file__).resolve().parent / 'keymap.yaml').read_text())
 layers = data['layers']
+tap = lambda key: key.get('t', '') if isinstance(key, dict) else key
 assert all(len(keys) == 38 for keys in layers.values())
-assert [key['t'] if isinstance(key, dict) else key for key in layers['Base'][:10]] == ['Q', 'W', 'F', 'P', 'B', 'J', 'L', 'U', 'Y', "'"]
-assert [key['t'] if isinstance(key, dict) else key for key in layers['Base'][10:20]] == list('ARSTGMNEIO')
-assert [key['t'] if isinstance(key, dict) else key for key in layers['Base'][21:31]] == ['Z', 'X', 'C', 'D', 'V', 'K', 'H', ',', '.', '/']
-assert [combo['p'] for combo in data['combos']] == [[2, 3], [1, 2, 3]]
-assert layers['Nav'][5:10] == ['PgUp', 'Line start', 'Up', 'Line end', 'Ins']
-assert layers['Nav'][15:19] == ['PgDn', 'Left', 'Down', 'Right']
-assert layers['Nav'][19]['t'] == 'Caps Word'
-assert layers['Nav'][4] == '`'
-assert layers['Mouse'][5:9] == ['Scroll Up', 'Scroll Left', 'Mouse Up', 'Scroll Right']
-assert layers['Mouse'][15:19] == ['Scroll Down', 'Mouse Left', 'Mouse Down', 'Mouse Right']
-assert layers['Nav'][26:31] == layers['Mouse'][26:31] == ['Redo', 'Paste', 'Copy', 'Cut', 'Undo']
-assert layers['Base'][33] == {'t': 'Bspc', 'h': 'Nav'}
-assert layers['Base'][36] == {'t': 'Space', 'h': 'Num'}
-assert layers['Base'][37]['t'] == 'Esc'
-assert layers['Tap'][33] == 'Bspc' and layers['Tap'][36] == 'Space'
-assert layers['Fun'][4] == '`' and layers['Fun'][14] == 'Fence'
-assert layers['Base'][30]['t'] == '/' and layers['Base'][30]['s'] == '?'
-assert layers['Sym'][33] == ')' and layers['Num'][33]['s'] == ')'
+assert [tap(k) for k in layers['Base'][:10]] == ['Q','W','F','P','','','L','U','Y','K']
+assert [tap(k) for k in layers['Base'][10:20]] == list('ARSTGMNEIO')
+assert [tap(k) for k in layers['Base'][21:31]] == ['Z','X','C','D','','','H','J','B','V']
+# The four excluded diagonal index positions stay blank on every layer.
+assert all(not tap(keys[i]) for keys in layers.values() for i in (4, 5, 25, 26))
+assert [combo['p'] for combo in data['combos']] == [[2,3], [1,2,3]]
+assert layers['Base'][32]['t'] == 'Magic' and layers['Base'][32]['h'] == 'Shift'
+assert layers['Base'][33] == {'t':'Bspc','h':'Nav'}
+assert layers['Base'][36] == {'t':'Space','h':'Num'}
+assert layers['Nav'][3] == 'PgUp' and layers['Nav'][14] == 'PgDn'
+assert layers['Mouse'][3] == 'Scroll Up' and layers['Mouse'][14] == 'Scroll Down'
+assert layers['Nav'][6:9] == ['Line start','Up','Line end']
+assert layers['Nav'][15:19] == ['Redo','Left','Down','Right']
+assert layers['Mouse'][16:19] == ['Mouse Left','Mouse Down','Mouse Right']
+assert layers['Nav'][27:31] == layers['Mouse'][27:31] == ['Paste','Copy','Cut','Undo']
+assert [tap(k) for k in layers['Sym'][:4]] == ['[',']','(',')']
+assert [tap(k) for k in layers['Sym'][10:15]] == [',','.','/',';','\\']
+assert [tap(k) for k in layers['Sym'][21:25]] == ["'",'-','=','`']
+assert layers['Sym'][12]['s'] == '?' and layers['Sym'][21]['s'] == '"'
+assert layers['Fun'][14] == 'Fence'
+assert layers['Fun'][27:31] == ['Vol -','Mute','Vol +','Lock Media 2×']
 assert 'Extra' not in layers
-assert all(not key for i, key in enumerate(layers['Unused']) if i not in (20, 31))
-print('PASS: layer sizes, navigation/mouse alignment, clipboard, Backspace and custom slots')
+print('PASS: 13+13 geometry, thumbs, punctuation, navigation and controls')

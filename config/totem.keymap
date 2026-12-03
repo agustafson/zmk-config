@@ -12,6 +12,31 @@
     heartbeat-ms = <2000>;
   };
   behaviors {
+    magic_shift: magic_shift {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      flavor = "balanced";
+      tapping-term-ms = <200>;
+      quick-tap-ms = <175>;
+      bindings = <&kp>, <&magic_shift_tap>;
+    };
+    magic_shift_tap: magic_shift_tap {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&shift_repeat>, <&caps_word>;
+      mods = <MOD_LSFT>;
+    };
+    shift_repeat: shift_repeat {
+      compatible = "zmk,behavior-adaptive-key";
+      #binding-cells = <0>;
+      bindings = <&sk LSHFT>;
+      repeat {
+        trigger-keys = <A B C D E F G H I J K L M N O P Q R S T U V W X Y Z>;
+        bindings = <&key_repeat>;
+        max-prior-idle-ms = <1200>;
+        strict-modifiers;
+      };
+    };
     fence: fence { compatible = "custom,behavior-fence"; #binding-cells = <0>; };
     combo_fence: combo_fence { compatible = "custom,behavior-combo-fence"; #binding-cells = <0>; };
     direct_fence: direct_fence { compatible = "custom,behavior-direct-fence"; #binding-cells = <0>; };
@@ -23,3 +48,5 @@
     combo_fence { key-positions = <1 2 3>; bindings = <&direct_fence>; timeout-ms = <50>; layers = <0>; };
   };
 };
+
+&sk { release-after-ms = <900>; quick-release; };
