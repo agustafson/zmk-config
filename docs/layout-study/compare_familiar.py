@@ -19,7 +19,10 @@ qwerty = {'Q':0,'W':1,'E':2,'R':3,'A':4,'S':5,'D':6,'F':7,'G':8,
 layouts = {
     'Current DH': 'QWFPARSTGZXCDLUYKMNEIOHJBV',
     'G/H balanced': 'QWFDARSTGZXCVLUYKHNEIOMJPB',
+    'B/J swapped': 'QWFDARSTGZXCVLUYKHNEIOMBPJ',
     'QWERTY P': 'QWFDARSTGZXCVLUYPHNEIOMJBK',
+    'J K bottom': 'QWFDARSTGZXCVLUYPHNEIOMBJK',
+    'J K L P top': 'QWFDARSTGZXCVJKLPHNEIOMUBY',
     'Keep DH P': 'QWFPARSTGZXCVLUYKHNEIOMJBD',
 }
 for name, keys in layouts.items():

@@ -1,5 +1,55 @@
 # Totem: 13 letter positions per hand
 
+## J, B and keeping J/K/L together
+
+The proposed G/H-balanced layout below puts J on the right middle bottom key
+and B on the right pinky bottom key. This is not because J is frequent: in the
+saved prose-heavy letter-pair proxy J accounts for approximately 0.16% of
+letters and B for 1.38%. The placement was selected while minimizing just
+distinct-letter same-finger pairs within the limited five-slot search described
+below. In particular, the right middle finger already types E and U, so putting
+B there makes BE/EB and BU/UB same-finger; examples include *be*, *because*,
+*but* and *build*. It is a trade-off against B/O on the right pinky in the
+balanced draft, not evidence that J needs a premium key.
+
+```text
+G/H balanced:                     Swap J and B:
+Q W F D ·   · L U Y K            Q W F D ·   · L U Y K
+A R S T G   H N E I O            A R S T G   H N E I O
+Z X C V ·   · M J P B            Z X C V ·   · M B P J
+
+J/K adjacent on bottom:           J/K/L/P on top:
+Q W F D ·   · L U Y P            Q W F D ·   · J K L P
+A R S T G   H N E I O            A R S T G   H N E I O
+Z X C V ·   · M B J K            Z X C V ·   · M U B Y
+```
+
+For the last option, the bottom-right M/U/B/Y assignment is the best of all
+six permutations of U/B/Y by the same narrow model, with M kept in its
+QWERTY position and all other shown letters fixed. Other arrangements, including
+changing the right home row, were not searched.
+
+| Candidate | 90/10 distinct-letter same-finger pairs | Salient shared-finger pairs |
+| --- | ---: | --- |
+| G/H balanced | 1.769% | B/O, P/I |
+| Swap J and B | 2.293% | B/E, B/U |
+| J/K adjacent on bottom | 2.529% | B/E, B/U, O/P |
+| J/K/L/P on top | 3.612% | I/L, E/K, O/P |
+
+These numbers use the same 90%-English, 10%-code letter-pair snapshot as the
+other comparisons. They are not accuracy, speed, comfort or pain measurements;
+they exclude non-letter keys, rolls, same-finger skipgrams and other effects.
+For J/K/L/P on top, the J, K and L keys keep their QWERTY *fingers* but move
+one row. With the existing right home row, K/E share the middle finger and
+L/I share the ring finger; the latter affects common IL/LI transitions.
+Preserving order and preserving finger assignment are useful but different
+forms of familiarity, neither of which guarantees fast adaptation between
+row-staggered and column-staggered keyboards. Do not treat these limited
+checks as exhaustive optimization.
+
+Reproduce the table with `python3 docs/layout-study/compare_familiar.py`.
+No alphabet change has been applied to the firmware.
+
 ## QWERTY-familiar G/H alternatives
 
 The user asked for a more QWERTY-familiar 13+13 option: keep G and H on the
