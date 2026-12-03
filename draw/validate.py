@@ -20,6 +20,11 @@ assert all(combo.get('l') == ['Base'] for combo in data['combos'])
 assert layers['Base'][32]['t'] == 'Magic' and layers['Base'][32]['h'] == 'Shift'
 assert layers['Base'][33] == {'t':'Bspc','h':'Nav'}
 assert layers['Base'][36] == {'t':'Space','h':'Num'}
+for pos, number, shifted in [(22,'1','!'),(23,'2','@'),(24,'3','#'),
+                              (11,'4','$'),(12,'5','%'),(13,'6','^'),
+                              (1,'7','&'),(2,'8','*'),(3,'9','('),(33,'0',')')]:
+    assert layers['Num'][pos] == {'t':number,'s':shifted}
+assert layers['Num'][17] == 'Shift' and layers['Num'][32]['h'] == 'Shift'
 assert layers['Nav'][3] == 'PgUp' and layers['Nav'][14] == 'PgDn'
 assert layers['Mouse'][3] == 'Scroll Up' and layers['Mouse'][14] == 'Scroll Down'
 assert layers['Nav'][6:9] == ['Line start','Up','Line end']

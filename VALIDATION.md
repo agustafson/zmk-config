@@ -1,5 +1,10 @@
 # Validation
 
+## Shifted number labels, 4 December 2026
+
+- The active Num bindings use ZMK's standard `N0`–`N9` keyboard usages; the right E-position is Shift and the left Magic Shift falls through to Base. Under a US/ABC host input source those usages have the standard shifted number-row symbols.
+- Regenerated the layer drawing and HUD definitions, and validated all ten number/symbol labels against the parsed keymap. No keyboard firmware changed. This was a source and diagram check; the Num+Shift sequence has not yet been tested on the physical keyboard or in a new simulator run.
+
 ## G/H punctuation combos, 4 December 2026
 
 - The left XIAO nRF52840 firmware compiled with the eight Base-only chords and is saved locally as `totem_left_13key_gh_combos.uf2`. The right UF2 rebuilt byte-for-byte identical to the previous G/H right UF2; no right-hand flash is needed for this change. The prior `totem_left_13key_gh_familiar.uf2` is retained locally as a rollback. UF2 files are ignored by Git.

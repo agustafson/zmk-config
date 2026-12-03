@@ -19,7 +19,8 @@ assert [c['p'] for c in data['combos']]==[[1,2],[2,3],[6,7],[7,8],[23,24],[22,23
 # Display them explicitly, while retaining the actual tap and hold bindings.
 shifted={'Sym':{0:'{',1:'}',10:'<',11:'>',12:'?',13:':',14:'|',
                 21:'"',22:'_',23:'+',24:'~'},
-         'Num':{0:'{',10:'>',14:'+',21:'~'}}
+         'Num':{0:'{',1:'&',2:'*',3:'(',10:'>',11:'$',12:'%',13:'^',14:'+',
+                21:'~',22:'!',23:'@',24:'#',33:')',34:'_'}}
 for layer, keys in shifted.items():
  for pos, symbol in keys.items():
   key=data['layers'][layer][pos]
@@ -56,6 +57,7 @@ def render(name,layers,columns=2,show_combos=False,separate_combos=False):
  svg=ET.tostring(doc,encoding='unicode');(root/f'draw/{name}.svg').write_text(svg)
  cairosvg.svg2png(bytestring=svg.encode(),write_to=str(root/f'draw/{name}.png'),scale=2)
 render('miryoku-base',['Base'],1)
+render('miryoku-num',['Num'],1)
 render('miryoku-combos',['Base'],1,True,True)
 render('miryoku-combo-overlay',['Base'],1,True)
 render('miryoku-nav-mouse',['Nav','Mouse'])
