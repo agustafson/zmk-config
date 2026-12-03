@@ -6,13 +6,13 @@ The integration is pinned to HUD commit `ddf52fb44a29fd7de2b260a465604c016b93445
 
 ## 1. Flash the updated left half
 
-On this Mac, `~/dev/zmk-config/build/firmware/totem_left_13key_colemak_dh_no_repeat.uf2` is the latest 13+13 trial. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_colemak_dh_swapped_thumbs.uf2` is the earlier layout and a rollback. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
+On this Mac, `~/dev/zmk-config/build/firmware/totem_left_13key_gh_familiar.uf2` is the latest 13+13 G/H trial. Firmware files in that directory are ignored by Git and will not appear in a fresh clone. `totem_left_13key_colemak_dh_no_repeat.uf2` is the prior 13+13 trial and a rollback. To build it yourself, follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart`. The build instructions produce `totem_left.uf2` and `totem_right.uf2`.
 
 1. Connect the **left** half over USB and press its reset button twice quickly.
-2. Copy `totem_left_13key_colemak_dh_no_repeat.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
+2. Copy `totem_left_13key_gh_familiar.uf2` (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.
 3. After the drive disappears and the half restarts, connect the left half to the Mac and test normal typing.
 
-On this Mac, the older `totem_left_layer_hud.uf2` includes the QWERTY fallback; `totem_left_before_layer_hud.uf2` is older still and has no HUD. Both are rollback files, not the current layout. The regular `totem_left.uf2` name is used by the main build instructions and will be overwritten by a new build, so do not assume it remains a rollback. The freshly built right-hand firmware is byte-for-byte identical to the previous right-hand build in our local test, so the right half does not need reflashing. A macOS copy warning can appear when a successful UF2 write causes the drive to restart; test the keyboard rather than relying on that warning alone. See [ZMK's flash instructions](https://zmk.dev/docs/user-setup#flash-uf2-files).
+On this Mac, the older `totem_left_layer_hud.uf2` includes the QWERTY fallback; `totem_left_before_layer_hud.uf2` is older still and has no HUD. Both are rollback files, not the current layout. The regular `totem_left.uf2` name is used by the main build instructions and will be overwritten by a new build, so do not assume it remains a rollback. The new and previous right-hand sources produce identical UF2s when built with the same settings; the new UF2 differs by eight bytes from the older saved right UF2, but the existing compatible right half should not need reflashing for this alphabet change. A macOS copy warning can appear when a successful UF2 write causes the drive to restart; test the keyboard rather than relying on that warning alone. See [ZMK's flash instructions](https://zmk.dev/docs/user-setup#flash-uf2-files).
 
 ## 2. Install the Mac HUD from the pinned source
 
@@ -59,7 +59,7 @@ The keyboard stores its layout in firmware. Once the current HUD-enabled firmwar
 
 Do not hold Shift while selecting a profile: Shift plus a profile key clears that profile's existing Bluetooth pairing. The first Mac's profile may not be profile 0 if you previously chose another one. See [ZMK's Bluetooth documentation](https://zmk.dev/docs/keymaps/behaviors/bluetooth) for more detail.
 
-The Totem sends the custom Colemak-DH adaptation from its firmware. Select a standard US/ABC input source on macOS when using it; applying a Colemak input source would remap the letters. You can choose a different input source when using the MacBook's built-in keyboard.
+The Totem sends the custom G/H alphabet from its firmware. Select a standard US/ABC input source on macOS when using it; applying a Colemak input source would remap the letters. You can choose a different input source when using the MacBook's built-in keyboard.
 
 ### Install the overlay
 

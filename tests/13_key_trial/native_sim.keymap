@@ -17,12 +17,15 @@
 &kscan {
   rows = <4>; columns = <10>; exit-after;
   events = <
-    // New right-hand alpha positions, then both swapped thumb taps.
+    // K/M/J/P/B, then the moved H/V/D positions and swapped thumb taps.
     ZMK_MOCK_PRESS(0,9,20) ZMK_MOCK_RELEASE(0,9,300)
     ZMK_MOCK_PRESS(2,6,20) ZMK_MOCK_RELEASE(2,6,300)
     ZMK_MOCK_PRESS(2,7,20) ZMK_MOCK_RELEASE(2,7,300)
     ZMK_MOCK_PRESS(2,8,20) ZMK_MOCK_RELEASE(2,8,300)
     ZMK_MOCK_PRESS(2,9,20) ZMK_MOCK_RELEASE(2,9,300)
+    ZMK_MOCK_PRESS(1,5,20) ZMK_MOCK_RELEASE(1,5,300)
+    ZMK_MOCK_PRESS(2,3,20) ZMK_MOCK_RELEASE(2,3,300)
+    ZMK_MOCK_PRESS(0,3,20) ZMK_MOCK_RELEASE(0,3,300)
     ZMK_MOCK_PRESS(3,3,20) ZMK_MOCK_RELEASE(3,3,300)
     ZMK_MOCK_PRESS(3,6,20) ZMK_MOCK_RELEASE(3,6,300)
     // Sym: comma, slash, then held Magic Shift plus slash, then right paren.
@@ -61,7 +64,16 @@
     ZMK_MOCK_PRESS(0,3,20) ZMK_MOCK_RELEASE(0,3,50)
     ZMK_MOCK_PRESS(0,3,20) ZMK_MOCK_RELEASE(0,3,300)
     ZMK_MOCK_PRESS(2,9,20) ZMK_MOCK_RELEASE(2,9,100)
-    // Retained F+P backtick and W+F+P Raycast fence, without Enter.
+    // Right-hand Cmd plus V, and Cmd plus [ while holding Sym.
+    ZMK_MOCK_PRESS(1,6,250) ZMK_MOCK_PRESS(2,3,20)
+    ZMK_MOCK_RELEASE(2,3,100) ZMK_MOCK_RELEASE(1,6,300)
+    ZMK_MOCK_PRESS(3,5,250) ZMK_MOCK_PRESS(1,6,50)
+    ZMK_MOCK_PRESS(0,0,20) ZMK_MOCK_RELEASE(0,0,100)
+    ZMK_MOCK_RELEASE(1,6,100) ZMK_MOCK_RELEASE(3,5,300)
+    // Ordinary sequential F then D outside the 50 ms window.
+    ZMK_MOCK_PRESS(0,2,20) ZMK_MOCK_RELEASE(0,2,100)
+    ZMK_MOCK_PRESS(0,3,20) ZMK_MOCK_RELEASE(0,3,300)
+    // Same physical backtick and fence chords, now labelled F+D and W+F+D.
     ZMK_MOCK_PRESS(0,2,20) ZMK_MOCK_PRESS(0,3,20)
     ZMK_MOCK_RELEASE(0,2,20) ZMK_MOCK_RELEASE(0,3,300)
     ZMK_MOCK_PRESS(0,1,10) ZMK_MOCK_PRESS(0,2,10) ZMK_MOCK_PRESS(0,3,10)

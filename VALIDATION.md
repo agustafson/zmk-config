@@ -1,5 +1,11 @@
 # Validation
 
+## QWERTY-familiar G/H trial, 3 December 2026
+
+- Left and right XIAO nRF52840 firmware built with pinned ZMK, Zephyr and HUD. The new right firmware is byte-for-byte identical to a rebuild of the previous DH source with the same settings. It differs by eight bytes from the older saved right UF2; existing compatible right firmware should still work, but the new right UF2 is available if needed. The left G/H and prior 13+13 DH UF2s are saved locally and ignored by Git.
+- The native-simulator scenario passed for the relocated letters, Space/Backspace, Magic Shift, punctuation, Nav, Media access, Cmd+V using right-hand Cmd, Cmd+[ on Sym, and the preserved physical backtick/fence chords (now F+D and W+F+D). Sequential F then D outside the 50 ms chord window produced both letters. The fence sent `;;fence` without Enter. The simulation cannot prove that a fast overlapping F/D roll will never accidentally trigger the chord, or verify physical comfort, Bluetooth pairing, Raycast expansion or app behavior.
+- All ten layer diagrams were regenerated, including the Tap and unreachable Unused layers; the HUD importer accepted 38 keys and ten layers. Neither the new firmware nor refreshed HUD has yet been tested on the physical keyboard.
+
 ## Magic Shift without repeat, 3 December 2026
 
 - The revised left-half firmware built with the pinned ZMK, Zephyr and HUD sources, without the adaptive-key dependency. It is saved locally as `totem_left_13key_colemak_dh_no_repeat.uf2`; the prior 13+13 firmware and the earlier swapped-thumb firmware remain available as rollbacks. The right half and layer positions are unchanged.

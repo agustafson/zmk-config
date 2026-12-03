@@ -235,7 +235,7 @@ draw_config:
   combo_w: 58
   combo_h: 34
   combo_diagrams_scale: 2
-  footer_text: TOTEM / Miryoku / Colemak-DH / Mac
+  footer_text: TOTEM / 13+13 G-H familiar / Mac
   svg_extra_style: 'svg.keymap { background-color: #f4f6fa; font-family: DejaVu Sans,
     sans-serif; font-size: 14px; fill: #18253c; }
 

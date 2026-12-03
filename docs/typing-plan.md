@@ -1,10 +1,10 @@
-# Learning Colemak-DH and Miryoku on your Totem
+# Learning the G/H layout and Miryoku on your Totem
 
-This plan practises three things together: Colemak-DH letters, Miryoku's thumb layers and the punctuation you actually use in Go and TypeScript. Your everyday work supplies most of the practice; short sessions target the parts that feel uncertain. The timing below is a flexible starting point, not a deadline.
+This plan practises three things together: the custom G/H letters, Miryoku's thumb layers and punctuation. Your everyday prose and work supply most of the practice; short sessions target the parts that feel uncertain. The timing below is a flexible starting point, not a deadline.
 
 ## Before you start
 
-- **With the Totem:** use the macOS **U.S. or ABC** input source. The firmware already produces Colemak-DH; applying another layout on the Mac will remap it again.
+- **With the Totem:** use the macOS **U.S. or ABC** input source. The firmware already produces the custom alphabet; applying another layout on the Mac will remap it again.
 - **Without the Totem:** use the normal macOS U.S. or ABC input source on the built-in QWERTY keyboard.
 - Keep the [base diagram](../draw/miryoku-base.png) and [all-layer diagram](../draw/miryoku-layers.png) visible. Check a website's on-screen keyboard carefully: it may show a conventional row-staggered keyboard rather than your split Totem and its layers. Trust the characters the site asks for and your diagram over its finger illustration.
 - Use a relaxed hand position and take breaks. Try the physical keyboard and layer timings before making a major change. A short daily session is plenty to start; pause if you feel pain, tingling or persistent discomfort.
@@ -35,8 +35,8 @@ Use the layer diagram rather than memorising everything at once. Hold the **righ
 1. **Pairs:** `()` `{}` `[]` `<>`. Try `(name)`, `{value}`, `[index]` and `<Type>`; include the closing character every time.
 2. **Operators and separators:** `=` `+` `-` `_` `:` `;` `/` and `\`. Then `:=`, `!=`, `==`, `=>`, `->`, `&&`, `||` and `//`.
 3. **Numbers:** on Num, practise `123 456 789 0`, then realistic values such as `8080`, `2026-11-11` and `v1.2.3`. For sustained entry, practise the Miryoku layer lock and its exit action from the layout guide. It stays locked until explicitly changed; this is not automatic Num Word.
-4. **Backticks:** on Base, try the **F+P** chord and practise `` ` `` inside a template or Markdown fragment. The keymap also has backtick on Nav and Fun. Practise `Cmd+backtick` separately for macOS window cycling.
-5. **Fence:** W+F+P emits the Raycast trigger `;;fence`; with the provided Raycast snippet configured, it should expand into a fenced block. It doesn't send Enter. First test in a scratch document, then an unsent draft in each browser, desktop and terminal agent you actually use. Expansion and insertion are controlled by Raycast and the host app; do not assume every input field handles multiline text the same way.
+4. **Backticks:** on Base, try the **F+D** chord and practise `` ` `` inside a template or Markdown fragment. The keymap also has backtick on Sym and Nav. Practise `Cmd+backtick` separately for macOS window cycling.
+5. **Fence:** W+F+D emits the Raycast trigger `;;fence`; with the provided Raycast snippet configured, it should expand into a fenced block. It doesn't send Enter. First test in a scratch document, then an unsent draft in each browser, desktop and terminal agent you actually use. Expansion and insertion are controlled by Raycast and the host app; do not assume every input field handles multiline text the same way.
 
 Use the unmodified character as the goal, not an assumption about physical keys: for example, a character on Sym might already include a Shift modifier in its firmware binding. Practise code with the actual hold and release actions used by your layout.
 

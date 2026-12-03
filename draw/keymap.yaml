@@ -5,7 +5,7 @@ layers:
   - Q
   - W
   - F
-  - P
+  - D
   - ''
   - ''
   - L
@@ -21,7 +21,7 @@ layers:
   - t: T
     h: Cmd
   - G
-  - M
+  - H
   - t: N
     h: Cmd
   - t: E
@@ -37,13 +37,13 @@ layers:
   - t: X
     h: Opt
   - C
-  - D
-  - ''
-  - ''
-  - H
-  - J
-  - B
   - V
+  - ''
+  - ''
+  - M
+  - J
+  - P
+  - B
   - t: Meh
     h: 3 mods
   - t: Magic
@@ -104,7 +104,7 @@ layers:
   - Q
   - W
   - F
-  - P
+  - D
   - ''
   - ''
   - L
@@ -116,7 +116,7 @@ layers:
   - S
   - T
   - G
-  - M
+  - H
   - N
   - E
   - I
@@ -126,13 +126,13 @@ layers:
   - Z
   - X
   - C
-  - D
-  - ''
-  - ''
-  - H
-  - J
-  - B
   - V
+  - ''
+  - ''
+  - M
+  - J
+  - P
+  - B
   - t: Meh
     h: 3 mods
   - t: Magic
@@ -294,8 +294,8 @@ layers:
   - Shift
   - Cmd
   - ''
-  - t: OUT TOG
-    s: OUT USB
+  - t: Output
+    s: USB
   - Prev track
   - Vol -
   - Next track
@@ -310,16 +310,16 @@ layers:
   - ''
   - t: BT
     h: '0'
-    s: '&u_macro_u_bt_sel_0'
+    s: Clear
   - t: BT
     h: '1'
-    s: '&u_macro_u_bt_sel_1'
+    s: Clear
   - t: BT
     h: '2'
-    s: '&u_macro_u_bt_sel_2'
+    s: Clear
   - t: BT
     h: '3'
-    s: '&u_macro_u_bt_sel_3'
+    s: Clear
   - t: Meh
     h: 3 mods
   - t: Magic

@@ -28,11 +28,11 @@ MIRYOKU_X(FUN, "Fun")
 #define U_SYM 8
 #define U_FUN 9
 
-// 13+13 Colemak-DH adaptation, with Ctrl / Option / Shift / Cmd.
+// 13+13 QWERTY-familiar G/H layout, with Ctrl / Option / Shift / Cmd.
 #define MIRYOKU_LAYER_BASE \
-&kp Q, &kp W, &kp F, &kp P, U_NA, U_NA, &kp L, &kp U, &kp Y, &kp K, \
-U_MT(LCTRL,A), U_MT(LALT,R), U_MT(LSHFT,S), U_MT(LGUI,T), &kp G, &kp M, U_MT(LGUI,N), U_MT(LSHFT,E), U_MT(LALT,I), U_MT(LCTRL,O), \
-U_LT(U_BUTTON,Z), U_MT(RALT,X), &kp C, &kp D, U_NA, U_NA, &kp H, &kp J, &kp B, &kp V, \
+&kp Q, &kp W, &kp F, &kp D, U_NA, U_NA, &kp L, &kp U, &kp Y, &kp K, \
+U_MT(LCTRL,A), U_MT(LALT,R), U_MT(LSHFT,S), U_MT(LGUI,T), &kp G, &kp H, U_MT(LGUI,N), U_MT(LSHFT,E), U_MT(LALT,I), U_MT(LCTRL,O), \
+U_LT(U_BUTTON,Z), U_MT(RALT,X), &kp C, &kp V, U_NA, U_NA, &kp M, &kp J, &kp P, &kp B, \
 U_NP, U_NP, &magic_shift LSHFT 0, U_LT(U_NAV,BSPC), U_LT(U_MOUSE,TAB), U_LT(U_SYM,RET), U_LT(U_NUM,SPACE), U_LT(U_FUN,ESC), U_NP, U_NP
 
 // No bindings lead here, and even direct activation cannot type QWERTY.
@@ -45,9 +45,9 @@ U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP, U_NP
 #define MIRYOKU_LAYERMAPPING_UNUSED MIRYOKU_MAPPING
 
 #define MIRYOKU_LAYER_TAP \
-&kp Q, &kp W, &kp F, &kp P, U_NA, U_NA, &kp L, &kp U, &kp Y, &kp K, \
-&kp A, &kp R, &kp S, &kp T, &kp G, &kp M, &kp N, &kp E, &kp I, &kp O, \
-&kp Z, &kp X, &kp C, &kp D, U_NA, U_NA, &kp H, &kp J, &kp B, &kp V, \
+&kp Q, &kp W, &kp F, &kp D, U_NA, U_NA, &kp L, &kp U, &kp Y, &kp K, \
+&kp A, &kp R, &kp S, &kp T, &kp G, &kp H, &kp N, &kp E, &kp I, &kp O, \
+&kp Z, &kp X, &kp C, &kp V, U_NA, U_NA, &kp M, &kp J, &kp P, &kp B, \
 U_NP, U_NP, &magic_shift LSHFT 0, &kp BSPC, &kp TAB, &kp RET, &kp SPACE, &kp ESC, U_NP, U_NP
 
 // Inverted-T. Page Up/Down use the left index top and inner-home positions,

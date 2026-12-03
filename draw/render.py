@@ -24,6 +24,9 @@ for layer, keys in shifted.items():
  for pos, symbol in keys.items():
   key=data['layers'][layer][pos]
   data['layers'][layer][pos]={**(key if isinstance(key,dict) else {'t':key}),'s':symbol}
+# The parser exposes macro names rather than their user-visible shifted action.
+for pos in range(27,31): data['layers']['Media'][pos]['s']='Clear'
+data['layers']['Media'][15]={'t':'Output','s':'USB'}
 data['layout']={'qmk_info_json':'draw/totem-layout.json'}
 for layer in ['Button','Nav','Mouse','Media','Num','Sym','Fun']:
  data['layers'][layer][32]={'t':'Magic','h':'Shift','s':'Caps Word','type':'trans'}
@@ -46,5 +49,5 @@ def render(name,layers,columns=2):
  cairosvg.svg2png(bytestring=svg.encode(),write_to=str(root/f'draw/{name}.png'),scale=2)
 render('miryoku-base',['Base'],1)
 render('miryoku-nav-mouse',['Nav','Mouse'])
-render('miryoku-layers',['Base','Nav','Mouse','Num','Sym','Fun','Media','Button'])
+render('miryoku-layers',['Base','Tap','Nav','Mouse','Num','Sym','Fun','Media','Button','Unused'])
 print('Rendered 38-key Miryoku diagrams from the ZMK source.')

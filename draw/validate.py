@@ -7,9 +7,11 @@ data = yaml.safe_load((Path(__file__).resolve().parent / 'keymap.yaml').read_tex
 layers = data['layers']
 tap = lambda key: key.get('t', '') if isinstance(key, dict) else key
 assert all(len(keys) == 38 for keys in layers.values())
-assert [tap(k) for k in layers['Base'][:10]] == ['Q','W','F','P','','','L','U','Y','K']
-assert [tap(k) for k in layers['Base'][10:20]] == list('ARSTGMNEIO')
-assert [tap(k) for k in layers['Base'][21:31]] == ['Z','X','C','D','','','H','J','B','V']
+assert [tap(k) for k in layers['Base'][:10]] == ['Q','W','F','D','','','L','U','Y','K']
+assert [tap(k) for k in layers['Base'][10:20]] == list('ARSTGHNEIO')
+assert [tap(k) for k in layers['Base'][21:31]] == ['Z','X','C','V','','','M','J','P','B']
+for index in list(range(20)) + list(range(21, 31)):
+    assert tap(layers['Base'][index]) == tap(layers['Tap'][index])
 # The four excluded diagonal index positions stay blank on every layer.
 assert all(not tap(keys[i]) for keys in layers.values() for i in (4, 5, 25, 26))
 assert [combo['p'] for combo in data['combos']] == [[2,3], [1,2,3]]
@@ -28,5 +30,6 @@ assert [tap(k) for k in layers['Sym'][21:25]] == ["'",'-','=','`']
 assert layers['Sym'][12]['s'] == '?' and layers['Sym'][21]['s'] == '"'
 assert layers['Fun'][14] == 'Fence'
 assert layers['Fun'][27:31] == ['Vol -','Mute','Vol +','Lock Media 2×']
+assert all(layers['Media'][i]['s'] == 'Clear' for i in range(27,31))
 assert 'Extra' not in layers
 print('PASS: 13+13 geometry, thumbs, punctuation, navigation and controls')

@@ -48,15 +48,16 @@ row-staggered and column-staggered keyboards. Do not treat these limited
 checks as exhaustive optimization.
 
 Reproduce the table with `python3 docs/layout-study/compare_familiar.py`.
-No alphabet change has been applied to the firmware.
+The G/H-balanced candidate was subsequently selected for the root firmware;
+the other comparisons remain research.
 
 ## QWERTY-familiar G/H alternatives
 
 The user asked for a more QWERTY-familiar 13+13 option: keep G and H on the
 inner home keys, and retain familiar positions wherever practical. Three
 proposals keep **Q, W, A, G, H, Z, X, C, V and M** in their corresponding
-QWERTY positions. They are research candidates; the active firmware remains
-the Colemak-DH-derived 13+13 layout.
+QWERTY positions. The balanced option was subsequently selected for the root
+firmware; the other two remain research candidates.
 
 ```text
 Balanced:                         QWERTY P:
@@ -140,7 +141,7 @@ does not make those tradeoffs disappear: our two designs relocate different
 letters, and the inner-home index keys are still used. Sources: [Colemak
 design](https://colemak.com/Design), [Colemak-DH](https://colemakmods.github.io/mod-dh/).
 
-Research notes, 3 December 2026. These began as proposals; the 13+13 Colemak-DH adaptation was subsequently built as the root trial, as described in [MIRYOKU.md](../MIRYOKU.md). The standard-Colemak adaptation and other candidates remain research, not additional active firmware. The geometry uses four three-key finger columns per hand, plus one additional index-finger position on each home row. The unused inner top and bottom positions are shown as dots. All 26 positions are letters, so punctuation needs another access path. The two inner home keys still require a horizontal reach.
+Research notes, 3 December 2026. These began as proposals; the 13+13 Colemak-DH adaptation was built as an earlier root trial, and the balanced G/H option later replaced it, as described in [MIRYOKU.md](../MIRYOKU.md). The standard-Colemak adaptation and other candidates remain research, not additional active firmware. The geometry uses four three-key finger columns per hand, plus one additional index-finger position on each home row. The unused inner top and bottom positions are shown as dots. All 26 positions are letters, so punctuation needs another access path. The two inner home keys still require a horizontal reach.
 
 ## Punctuation combo ideas for a later trial
 
@@ -154,7 +155,7 @@ For the DH adaptation only, these are possible **two-finger chord ideas**, not i
 | C+D | slash | question mark |
 | H+J | backslash | pipe |
 
-This is physically symmetric in that each chord uses adjacent fingers; test whether each hand and position is comfortable. It deliberately uses bottom-row keys within the straight columns, since the user clarified those are fine. `F+P` currently produces backtick, and `W+F+P` currently produces the fence. Reassigning those positions requires deliberately resolving the overlapping pairs and triple and retesting fence behavior; it would also change an established shortcut. X currently doubles as Option when held, so X+C needs particular testing with modifier holds and the existing combo recognition. Backtick remains accessible on Sym and Nav, and the fence remains on Fun, but adding any proposed combos is a separate decision.
+These ideas use adjacent fingers and the old DH letter labels. On the active G/H alphabet the old `F+P` physical chord is `F+D`, and the old `W+F+P` is `W+F+D`; they still trigger backtick and fence respectively. Reassigning those positions requires deliberately resolving the overlapping pairs and triple and retesting fence behavior. X doubles as Option when held, so X+C needs particular testing with modifier holds and combo recognition. Backtick remains accessible on Sym and Nav, and the fence remains on Fun; adding any proposed punctuation combos is a separate decision.
 
 The saved English bigram snapshot estimates WF/FW, FP/PF, XC/CX, CD/DC and HJ/JH at approximately 0.0036%, 0.0038%, 0.021%, 0.0081% and 0.0002% respectively of adjacent letter pairs. Those are corpus frequencies, **not accidental-trigger rates**: they omit spaces, punctuation, hold duration, rolls, typing speed and interactions with other chords. A combo delays or intercepts its constituent keys while the keyboard decides whether a chord is forming. Check ordinary typing, shortcuts, overlapping three-key chords and false positives on the actual device before expanding the set.
 

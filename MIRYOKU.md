@@ -1,15 +1,15 @@
-# Totem 13+13 Colemak-DH trial
+# Totem 13+13 G/H trial
 
-This is a custom Colemak-DH adaptation on a Miryoku-inspired 38-key Totem. It uses exactly 13 letter positions per hand: four straight finger columns and one extra index-finger key on each home row. The inner top and bottom index positions are disabled on **every** layer. The two far-pinky Hyper and Meh keys remain available as optional exceptions.
+This is a custom QWERTY-familiar, Colemak-inspired alphabet on a Miryoku-inspired 38-key Totem. It uses exactly 13 letter positions per hand: four straight finger columns and one extra index-finger key on each home row. The inner top and bottom index positions are disabled on **every** layer. The two far-pinky Hyper and Meh keys remain available as optional exceptions.
 
 ```text
 Left:                         Right:
- Q   W   F   P   ·             ·   L   U   Y   K
- A   R   S   T   G             M   N   E   I   O
- Z   X   C   D   ·             ·   H   J   B   V
+ Q   W   F   D   ·             ·   L   U   Y   K
+ A   R   S   T   G             H   N   E   I   O
+ Z   X   C   V   ·             ·   M   J   P   B
 ```
 
-Compared with your previous Totem Colemak-DH layout, B and V move to the right, and J and K fill the right-hand straight columns. The other 22 letters retain their physical positions. The home-row holds are **Ctrl, Option, Shift, Command** from the outside towards the centre, mirrored across the hands. Select the **U.S. or ABC** macOS input source: the keyboard sends the new letters itself.
+Compared with the previous 13+13 Colemak-DH trial, D, P, H, M, V and B change positions; the other 20 letters stay put. Z/X/C/V and G/H/M match their logical QWERTY positions. V and the left Cmd hold are both on the left index finger, so use right-hand N/Cmd for Cmd+V, or use Paste on Nav. The home-row holds are **Ctrl, Option, Shift, Command** from the outside towards the centre, mirrored across the hands. Select the **U.S. or ABC** macOS input source: the keyboard sends the new letters itself.
 
 ## Thumbs and Magic Shift
 
@@ -41,9 +41,9 @@ Hold the **right inner Enter/Sym thumb**. The left-hand keys below are shown in 
 
 The parentheses are sent as shifted US number keycodes; applying Shift again does not turn them into angle brackets. For `<` and `>`, use Shift with comma and period. For `?`, use Shift with slash. On the right half, Sym also has `! @ # $` across the usable top row, `%` on the inner home key, and `^ & * +` across the usable bottom row; the right home modifiers remain available. These right-hand symbols take the same hand as the Sym thumb, so test whether they are comfortable.
 
-F+P on Base still sends backtick, and W+F+P sends the existing Raycast fence trigger. Both use a 50 ms chord window. The fence types `;;fence` and **does not send Enter**; expansion requires the imported `raycast-code-fence.json` snippet in Raycast. Test in an unsent field, including terminal agents, because applications can interpret snippet expansion differently. The fence is also on Fun + the left inner home index key. A plain backtick is also on Sym + the left bottom index key and Nav + the left top middle-finger key.
+F+D on Base sends backtick, and W+F+D sends the existing Raycast fence trigger. These are the same physical keys as the old F+P and W+F+P chords; D has replaced P on that key. Both use a 50 ms chord window, so very fast overlapping F/D typing can trigger the backtick; try it during real typing. The fence types `;;fence` and **does not send Enter**; expansion requires the imported `raycast-code-fence.json` snippet in Raycast. Test in an unsent field, including terminal agents, because applications can interpret snippet expansion differently. The fence is also on Fun + the left inner home index key. A plain backtick is also on Sym + the left bottom index key and Nav + the left top middle-finger key.
 
-Additional punctuation combos are **ideas for a later trial**, not active: possible top-row W+F for comma and F+P for period would replace the current F+P backtick chord, and the overlapping W+F+P fence must be evaluated as a group. Letter-pair collisions, rolling across chords, Shift and timing all need testing; avoid promising accidental-trigger-free typing.
+Additional punctuation combos are **ideas for a later trial**, not active. Earlier ideas used the old F+P labels; on the current alphabet those physical positions are F+D, which already sends backtick. Reassigning them requires considering the overlapping W+F+D fence as well. Letter-pair collisions, rolling across chords, Shift and timing all need testing.
 
 ## Num, navigation, mouse and controls
 

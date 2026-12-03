@@ -1,4 +1,4 @@
-<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1829" height="1588" viewBox="0 0 1829 1588" class="keymap">
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1829" height="1968" viewBox="0 0 1829 1968" class="keymap">
 <ns0:rect width="100%" height="100%" fill="#f4f6fa" /><ns0:style>/* inherit to force styles through use tags */
 svg path {
     fill: inherit;
@@ -157,7 +157,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(271, 56)" class="key keypos-3">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">P</ns0:text>
+<ns0:text x="0" y="0" class="key tap">D</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(330, 65)" class="key keypos-4">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -207,7 +207,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(520, 121)" class="key keypos-15">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">M</ns0:text>
+<ns0:text x="0" y="0" class="key tap">H</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(580, 112)" class="key keypos-16">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -251,7 +251,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(271, 168)" class="key keypos-24">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">D</ns0:text>
+<ns0:text x="0" y="0" class="key tap">V</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(330, 177)" class="key keypos-25">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -261,7 +261,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(580, 168)" class="key keypos-27">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">H</ns0:text>
+<ns0:text x="0" y="0" class="key tap">M</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(639, 140)" class="key keypos-28">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -269,11 +269,11 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(699, 174) rotate(4.0)" class="key keypos-29">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">B</ns0:text>
+<ns0:text x="0" y="0" class="key tap">P</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(754, 223) rotate(10.0)" class="key keypos-30">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">V</ns0:text>
+<ns0:text x="0" y="0" class="key tap">B</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(817, 209) rotate(10.0)" class="key keypos-31">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -318,7 +318,164 @@ text.label, text.footer { stroke: none; }
 </ns0:a></ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(947, 0)" class="layer-Nav">
+<ns0:g transform="translate(947, 0)" class="layer-Tap">
+<ns0:text x="0" y="35" class="label" id="Tap">Tap</ns0:text>
+<ns0:g transform="translate(0, 70)">
+<ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Q</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(144, 62) rotate(-4.0)" class="key keypos-1">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">W</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(212, 28)" class="key keypos-2">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">F</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(271, 56)" class="key keypos-3">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">D</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(330, 65)" class="key keypos-4">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(520, 65)" class="key keypos-5">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(580, 56)" class="key keypos-6">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">L</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(639, 28)" class="key keypos-7">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">U</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(706, 62) rotate(4.0)" class="key keypos-8">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Y</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(773, 113) rotate(10.0)" class="key keypos-9">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">K</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(87, 168) rotate(-10.0)" class="key keypos-10">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">A</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(148, 118) rotate(-4.0)" class="key keypos-11">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">R</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(212, 84)" class="key keypos-12">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">S</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(271, 112)" class="key keypos-13">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">T</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(330, 121)" class="key keypos-14">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">G</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(520, 121)" class="key keypos-15">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">H</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(580, 112)" class="key keypos-16">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">N</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(639, 84)" class="key keypos-17">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">E</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(703, 118) rotate(4.0)" class="key keypos-18">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">I</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(764, 168) rotate(10.0)" class="key keypos-19">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">O</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(34, 209) rotate(-10.0)" class="key keypos-20">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Hyper</ns0:text>
+<ns0:text x="0" y="20" class="key hold">4 mods</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(97, 223) rotate(-10.0)" class="key keypos-21">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Z</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(152, 174) rotate(-4.0)" class="key keypos-22">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">X</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(212, 140)" class="key keypos-23">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">C</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(271, 168)" class="key keypos-24">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">V</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(330, 177)" class="key keypos-25">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(520, 177)" class="key keypos-26">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(580, 168)" class="key keypos-27">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">M</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(639, 140)" class="key keypos-28">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">J</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(699, 174) rotate(4.0)" class="key keypos-29">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">P</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(754, 223) rotate(10.0)" class="key keypos-30">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">B</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(817, 209) rotate(10.0)" class="key keypos-31">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Meh</ns0:text>
+<ns0:text x="0" y="20" class="key hold">3 mods</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(255, 236)" class="key keypos-32">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Magic</ns0:text>
+<ns0:text x="0" y="20" class="key hold">Shift</ns0:text>
+<ns0:text x="0" y="-20" class="key shifted"><ns0:tspan style="font-size: 7.80px">Caps Word</ns0:tspan></ns0:text>
+</ns0:g>
+<ns0:g transform="translate(320, 245) rotate(15.0)" class="key keypos-33">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Bspc</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(381, 270) rotate(30.0)" class="key keypos-34">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Tab</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(470, 270) rotate(-30.0)" class="key keypos-35">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Enter</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(531, 245) rotate(-15.0)" class="key keypos-36">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Space</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(596, 236)" class="key keypos-37">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Esc</ns0:text>
+</ns0:g>
+</ns0:g>
+</ns0:g>
+<ns0:g transform="translate(32, 380)" class="layer-Nav">
 <ns0:text x="0" y="35" class="label" id="Nav">Nav</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -487,7 +644,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(32, 380)" class="layer-Mouse">
+<ns0:g transform="translate(947, 380)" class="layer-Mouse">
 <ns0:text x="0" y="35" class="label" id="Mouse">Mouse</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -673,7 +830,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(947, 380)" class="layer-Num">
+<ns0:g transform="translate(32, 759)" class="layer-Num">
 <ns0:text x="0" y="35" class="label" id="Num">Num</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -840,7 +997,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(32, 759)" class="layer-Sym">
+<ns0:g transform="translate(947, 759)" class="layer-Sym">
 <ns0:text x="0" y="35" class="label" id="Sym">Sym</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -1005,7 +1162,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(947, 759)" class="layer-Fun">
+<ns0:g transform="translate(32, 1139)" class="layer-Fun">
 <ns0:text x="0" y="35" class="label" id="Fun">Fun</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -1171,7 +1328,7 @@ text.label, text.footer { stroke: none; }
 </ns0:a></ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(32, 1139)" class="layer-Media">
+<ns0:g transform="translate(947, 1139)" class="layer-Media">
 <ns0:text x="0" y="35" class="label" id="Media">Media</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -1246,10 +1403,8 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 <ns0:g transform="translate(520, 121)" class="key keypos-15">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
-<ns0:text x="0" y="0" class="key tap">
-<ns0:tspan x="0" dy="-0.3em">OUT</ns0:tspan><ns0:tspan x="0" dy="1.2em">TOG</ns0:tspan>
-</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted">OUT USB</ns0:text>
+<ns0:text x="0" y="0" class="key tap">Output</ns0:text>
+<ns0:text x="0" y="-20" class="key shifted">USB</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(580, 112)" class="key keypos-16">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -1309,25 +1464,25 @@ text.label, text.footer { stroke: none; }
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
 <ns0:text x="0" y="0" class="key tap">BT</ns0:text>
 <ns0:text x="0" y="20" class="key hold">0</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted"><ns0:tspan style="font-size: 6.40px">&amp;u_macro_u…</ns0:tspan></ns0:text>
+<ns0:text x="0" y="-20" class="key shifted">Clear</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(639, 140)" class="key keypos-28">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
 <ns0:text x="0" y="0" class="key tap">BT</ns0:text>
 <ns0:text x="0" y="20" class="key hold">1</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted"><ns0:tspan style="font-size: 6.40px">&amp;u_macro_u…</ns0:tspan></ns0:text>
+<ns0:text x="0" y="-20" class="key shifted">Clear</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(699, 174) rotate(4.0)" class="key keypos-29">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
 <ns0:text x="0" y="0" class="key tap">BT</ns0:text>
 <ns0:text x="0" y="20" class="key hold">2</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted"><ns0:tspan style="font-size: 6.40px">&amp;u_macro_u…</ns0:tspan></ns0:text>
+<ns0:text x="0" y="-20" class="key shifted">Clear</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(754, 223) rotate(10.0)" class="key keypos-30">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
 <ns0:text x="0" y="0" class="key tap">BT</ns0:text>
 <ns0:text x="0" y="20" class="key hold">3</ns0:text>
-<ns0:text x="0" y="-20" class="key shifted"><ns0:tspan style="font-size: 6.40px">&amp;u_macro_u…</ns0:tspan></ns0:text>
+<ns0:text x="0" y="-20" class="key shifted">Clear</ns0:text>
 </ns0:g>
 <ns0:g transform="translate(817, 209) rotate(10.0)" class="key keypos-31">
 <ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
@@ -1362,7 +1517,7 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:g transform="translate(947, 1139)" class="layer-Button">
+<ns0:g transform="translate(32, 1518)" class="layer-Button">
 <ns0:text x="0" y="35" class="label" id="Button">Button</ns0:text>
 <ns0:g transform="translate(0, 70)">
 <ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
@@ -1527,4 +1682,127 @@ text.label, text.footer { stroke: none; }
 </ns0:g>
 </ns0:g>
 </ns0:g>
-<ns0:text x="1797.0" y="1553.0" class="footer">TOTEM / Miryoku / Colemak-DH / Mac</ns0:text></ns0:svg>
+<ns0:g transform="translate(947, 1518)" class="layer-Unused">
+<ns0:text x="0" y="35" class="label" id="Unused">Unused</ns0:text>
+<ns0:g transform="translate(0, 70)">
+<ns0:g transform="translate(78, 113) rotate(-10.0)" class="key keypos-0">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(144, 62) rotate(-4.0)" class="key keypos-1">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(212, 28)" class="key keypos-2">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(271, 56)" class="key keypos-3">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(330, 65)" class="key keypos-4">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(520, 65)" class="key keypos-5">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(580, 56)" class="key keypos-6">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(639, 28)" class="key keypos-7">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(706, 62) rotate(4.0)" class="key keypos-8">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(773, 113) rotate(10.0)" class="key keypos-9">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(87, 168) rotate(-10.0)" class="key keypos-10">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(148, 118) rotate(-4.0)" class="key keypos-11">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(212, 84)" class="key keypos-12">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(271, 112)" class="key keypos-13">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(330, 121)" class="key keypos-14">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(520, 121)" class="key keypos-15">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(580, 112)" class="key keypos-16">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(639, 84)" class="key keypos-17">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(703, 118) rotate(4.0)" class="key keypos-18">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(764, 168) rotate(10.0)" class="key keypos-19">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(34, 209) rotate(-10.0)" class="key keypos-20">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Hyper</ns0:text>
+<ns0:text x="0" y="20" class="key hold">4 mods</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(97, 223) rotate(-10.0)" class="key keypos-21">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(152, 174) rotate(-4.0)" class="key keypos-22">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(212, 140)" class="key keypos-23">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(271, 168)" class="key keypos-24">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(330, 177)" class="key keypos-25">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(520, 177)" class="key keypos-26">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(580, 168)" class="key keypos-27">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(639, 140)" class="key keypos-28">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(699, 174) rotate(4.0)" class="key keypos-29">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(754, 223) rotate(10.0)" class="key keypos-30">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(817, 209) rotate(10.0)" class="key keypos-31">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+<ns0:text x="0" y="0" class="key tap">Meh</ns0:text>
+<ns0:text x="0" y="20" class="key hold">3 mods</ns0:text>
+</ns0:g>
+<ns0:g transform="translate(255, 236)" class="key keypos-32">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(320, 245) rotate(15.0)" class="key keypos-33">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(381, 270) rotate(30.0)" class="key keypos-34">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(470, 270) rotate(-30.0)" class="key keypos-35">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(531, 245) rotate(-15.0)" class="key keypos-36">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+<ns0:g transform="translate(596, 236)" class="key keypos-37">
+<ns0:rect rx="6" ry="6" x="-27" y="-25" width="53" height="50" class="key" />
+</ns0:g>
+</ns0:g>
+</ns0:g>
+<ns0:text x="1797.0" y="1933.0" class="footer">TOTEM / 13+13 G-H familiar / Mac</ns0:text></ns0:svg>

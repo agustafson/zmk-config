@@ -310,7 +310,7 @@
      "type": "key"
     },
     {
-     "tap": "P",
+     "tap": "D",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -382,7 +382,7 @@
      "type": "key"
     },
     {
-     "tap": "M",
+     "tap": "H",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -436,7 +436,7 @@
      "type": "key"
     },
     {
-     "tap": "D",
+     "tap": "V",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -454,7 +454,7 @@
      "type": "key"
     },
     {
-     "tap": "H",
+     "tap": "M",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -466,13 +466,13 @@
      "type": "key"
     },
     {
-     "tap": "B",
+     "tap": "P",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "V",
+     "tap": "B",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -770,7 +770,7 @@
      "type": "key"
     },
     {
-     "tap": "P",
+     "tap": "D",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -842,7 +842,7 @@
      "type": "key"
     },
     {
-     "tap": "M",
+     "tap": "H",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -896,7 +896,7 @@
      "type": "key"
     },
     {
-     "tap": "D",
+     "tap": "V",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -914,7 +914,7 @@
      "type": "key"
     },
     {
-     "tap": "H",
+     "tap": "M",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -926,13 +926,13 @@
      "type": "key"
     },
     {
-     "tap": "B",
+     "tap": "P",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "V",
+     "tap": "B",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1762,9 +1762,9 @@
      "type": "key"
     },
     {
-     "tap": "OUT TOG",
+     "tap": "Output",
      "hold": "",
-     "shifted": "OUT USB",
+     "shifted": "USB",
      "type": "key"
     },
     {
@@ -1836,25 +1836,25 @@
     {
      "tap": "BT",
      "hold": "0",
-     "shifted": "&u_macro_u_bt_sel_0",
+     "shifted": "Clear",
      "type": "key"
     },
     {
      "tap": "BT",
      "hold": "1",
-     "shifted": "&u_macro_u_bt_sel_1",
+     "shifted": "Clear",
      "type": "key"
     },
     {
      "tap": "BT",
      "hold": "2",
-     "shifted": "&u_macro_u_bt_sel_2",
+     "shifted": "Clear",
      "type": "key"
     },
     {
      "tap": "BT",
      "hold": "3",
-     "shifted": "&u_macro_u_bt_sel_3",
+     "shifted": "Clear",
      "type": "key"
     },
     {
@@ -2918,7 +2918,7 @@
     "Q",
     "W",
     "F",
-    "P",
+    "D",
     "",
     "",
     "L",
@@ -2942,7 +2942,7 @@
      "h": "Cmd"
     },
     "G",
-    "M",
+    "H",
     {
      "t": "N",
      "h": "Cmd"
@@ -2972,13 +2972,13 @@
      "h": "Opt"
     },
     "C",
-    "D",
-    "",
-    "",
-    "H",
-    "J",
-    "B",
     "V",
+    "",
+    "",
+    "M",
+    "J",
+    "P",
+    "B",
     {
      "t": "Meh",
      "h": "3 mods"
@@ -3059,7 +3059,7 @@
     "Q",
     "W",
     "F",
-    "P",
+    "D",
     "",
     "",
     "L",
@@ -3071,7 +3071,7 @@
     "S",
     "T",
     "G",
-    "M",
+    "H",
     "N",
     "E",
     "I",
@@ -3083,13 +3083,13 @@
     "Z",
     "X",
     "C",
-    "D",
-    "",
-    "",
-    "H",
-    "J",
-    "B",
     "V",
+    "",
+    "",
+    "M",
+    "J",
+    "P",
+    "B",
     {
      "t": "Meh",
      "h": "3 mods"
@@ -3284,8 +3284,8 @@
     "Cmd",
     "",
     {
-     "t": "OUT TOG",
-     "s": "OUT USB"
+     "t": "Output",
+     "s": "USB"
     },
     "Prev track",
     "Vol -",
@@ -3304,22 +3304,22 @@
     {
      "t": "BT",
      "h": "0",
-     "s": "&u_macro_u_bt_sel_0"
+     "s": "Clear"
     },
     {
      "t": "BT",
      "h": "1",
-     "s": "&u_macro_u_bt_sel_1"
+     "s": "Clear"
     },
     {
      "t": "BT",
      "h": "2",
-     "s": "&u_macro_u_bt_sel_2"
+     "s": "Clear"
     },
     {
      "t": "BT",
      "h": "3",
-     "s": "&u_macro_u_bt_sel_3"
+     "s": "Clear"
     },
     {
      "t": "Meh",
@@ -3838,7 +3838,7 @@
     "combo_w": 58,
     "combo_h": 34,
     "combo_diagrams_scale": 2,
-    "footer_text": "TOTEM / Miryoku / Colemak-DH / Mac",
+    "footer_text": "TOTEM / 13+13 G-H familiar / Mac",
     "svg_extra_style": "svg.keymap { background-color: #f4f6fa; font-family: DejaVu Sans, sans-serif; font-size: 14px; fill: #18253c; }\nrect.key { fill: #ffffff; stroke: #c6d0df; stroke-width: 1; }\ntext.label { font-size: 19px; font-weight: 700; fill: #18253c; }\ntext.hold { fill: #23699a; font-size: 10px; }\ntext.shifted { fill: #927031; font-size: 10px; }\ntext.footer { fill: #596b83; font-size: 12px; }\nrect.combo { fill: #123756; stroke: #123756; }\ntext.combo { fill: #ffffff; font-size: 13px; }\ntext.combo.hold, text.combo.shifted { fill: #dceaf6; font-size: 8px; }\nrect.held { fill: #bce5db; stroke: #429a87; }\nrect.ghost { fill: #e8edf4; stroke: #d0d9e5; }\ntext.ghost { fill: #77869a; }\npath.combo { stroke: #759cb7; stroke-width: 1.5; fill: none; }\n\ntext.label, text.footer { stroke: none; }\n"
    }
   }
