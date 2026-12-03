@@ -143,9 +143,11 @@ design](https://colemak.com/Design), [Colemak-DH](https://colemakmods.github.io/
 
 Research notes, 3 December 2026. These began as proposals; the 13+13 Colemak-DH adaptation was built as an earlier root trial, and the balanced G/H option later replaced it, as described in [MIRYOKU.md](../MIRYOKU.md). The standard-Colemak adaptation and other candidates remain research, not additional active firmware. The geometry uses four three-key finger columns per hand, plus one additional index-finger position on each home row. The unused inner top and bottom positions are shown as dots. All 26 positions are letters, so punctuation needs another access path. The two inner home keys still require a horizontal reach.
 
-## Punctuation combo ideas for a later trial
+## Earlier punctuation combo ideas
 
-For the DH adaptation only, these are possible **two-finger chord ideas**, not implemented:
+For the earlier DH adaptation, these were possible two-finger chord ideas. The
+subsequent G/H firmware uses the different, user-selected chords listed in the
+[current guide](../MIRYOKU.md#base-layer-punctuation-combos).
 
 | Chord | Possible output | Shifted output |
 | --- | --- | --- |
@@ -155,7 +157,11 @@ For the DH adaptation only, these are possible **two-finger chord ideas**, not i
 | C+D | slash | question mark |
 | H+J | backslash | pipe |
 
-These ideas use adjacent fingers and the old DH letter labels. On the active G/H alphabet the old `F+P` physical chord is `F+D`, and the old `W+F+P` is `W+F+D`; they still trigger backtick and fence respectively. Reassigning those positions requires deliberately resolving the overlapping pairs and triple and retesting fence behavior. X doubles as Option when held, so X+C needs particular testing with modifier holds and combo recognition. Backtick remains accessible on Sym and Nav, and the fence remains on Fun; adding any proposed punctuation combos is a separate decision.
+These ideas use adjacent fingers and the old DH letter labels. The current G/H
+layout uses different chord positions: F+D is now full stop, C+V is backtick,
+and X+C+V is the fence. X also doubles as Option when held, so the overlapping
+chord needs physical testing with modifier holds and timing. Backtick remains
+accessible on Sym and Nav, and the fence remains on Fun.
 
 The saved English bigram snapshot estimates WF/FW, FP/PF, XC/CX, CD/DC and HJ/JH at approximately 0.0036%, 0.0038%, 0.021%, 0.0081% and 0.0002% respectively of adjacent letter pairs. Those are corpus frequencies, **not accidental-trigger rates**: they omit spaces, punctuation, hold duration, rolls, typing speed and interactions with other chords. A combo delays or intercepts its constituent keys while the keyboard decides whether a chord is forming. Check ordinary typing, shortcuts, overlapping three-key chords and false positives on the actual device before expanding the set.
 

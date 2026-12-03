@@ -483,15 +483,51 @@ layers:
     type: held
 combos:
 - p:
+  - 1
+  - 2
+  k: ','
+  l:
+  - Base
+- p:
   - 2
   - 3
+  k: .
+  l:
+  - Base
+- p:
+  - 6
+  - 7
+  k: '?'
+  l:
+  - Base
+- p:
+  - 7
+  - 8
+  k: \
+  l:
+  - Base
+- p:
+  - 23
+  - 24
   k: '`'
   l:
   - Base
 - p:
-  - 1
-  - 2
-  - 3
+  - 22
+  - 23
+  - 24
   k: Fence
+  l:
+  - Base
+- p:
+  - 27
+  - 28
+  k: ''''
+  l:
+  - Base
+- p:
+  - 28
+  - 29
+  k: '"'
   l:
   - Base

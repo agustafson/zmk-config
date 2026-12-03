@@ -73,11 +73,49 @@
     // Ordinary sequential F then D outside the 50 ms window.
     ZMK_MOCK_PRESS(0,2,20) ZMK_MOCK_RELEASE(0,2,100)
     ZMK_MOCK_PRESS(0,3,20) ZMK_MOCK_RELEASE(0,3,300)
-    // Same physical backtick and fence chords, now labelled F+D and W+F+D.
-    ZMK_MOCK_PRESS(0,2,20) ZMK_MOCK_PRESS(0,3,20)
-    ZMK_MOCK_RELEASE(0,2,20) ZMK_MOCK_RELEASE(0,3,300)
-    ZMK_MOCK_PRESS(0,1,10) ZMK_MOCK_PRESS(0,2,10) ZMK_MOCK_PRESS(0,3,10)
-    ZMK_MOCK_RELEASE(0,1,20) ZMK_MOCK_RELEASE(0,2,20) ZMK_MOCK_RELEASE(0,3,800)
+    // All eight Base combos, allowing a pause between each chord.
+    ZMK_MOCK_PRESS(0,1,15) ZMK_MOCK_PRESS(0,2,15)
+    ZMK_MOCK_RELEASE(0,1,15) ZMK_MOCK_RELEASE(0,2,250) // W+F comma
+    ZMK_MOCK_PRESS(0,2,15) ZMK_MOCK_PRESS(0,3,15)
+    ZMK_MOCK_RELEASE(0,2,15) ZMK_MOCK_RELEASE(0,3,250) // F+D period
+    ZMK_MOCK_PRESS(0,6,15) ZMK_MOCK_PRESS(0,7,15)
+    ZMK_MOCK_RELEASE(0,6,15) ZMK_MOCK_RELEASE(0,7,250) // L+U question
+    ZMK_MOCK_PRESS(0,7,15) ZMK_MOCK_PRESS(0,8,15)
+    ZMK_MOCK_RELEASE(0,7,15) ZMK_MOCK_RELEASE(0,8,250) // U+Y backslash
+    ZMK_MOCK_PRESS(2,2,15) ZMK_MOCK_PRESS(2,3,15)
+    ZMK_MOCK_RELEASE(2,2,15) ZMK_MOCK_RELEASE(2,3,250) // C+V grave
+    ZMK_MOCK_PRESS(2,1,10) ZMK_MOCK_PRESS(2,2,10) ZMK_MOCK_PRESS(2,3,10)
+    ZMK_MOCK_RELEASE(2,1,15) ZMK_MOCK_RELEASE(2,2,15) ZMK_MOCK_RELEASE(2,3,500) // X+C+V fence
+    ZMK_MOCK_PRESS(2,6,15) ZMK_MOCK_PRESS(2,7,15)
+    ZMK_MOCK_RELEASE(2,6,15) ZMK_MOCK_RELEASE(2,7,250) // M+J single quote
+    ZMK_MOCK_PRESS(2,7,15) ZMK_MOCK_PRESS(2,8,15)
+    ZMK_MOCK_RELEASE(2,7,15) ZMK_MOCK_RELEASE(2,8,250) // J+P double quote
+    // Recent P prevents a quick overlapping L/U roll becoming a question mark.
+    ZMK_MOCK_PRESS(2,8,20) ZMK_MOCK_RELEASE(2,8,10)
+    ZMK_MOCK_PRESS(0,6,15) ZMK_MOCK_PRESS(0,7,15)
+    ZMK_MOCK_RELEASE(0,6,10) ZMK_MOCK_RELEASE(0,7,250)
+    // Cmd+C and Cmd+V remain separate when tapped sequentially.
+    ZMK_MOCK_PRESS(1,6,250)
+    ZMK_MOCK_PRESS(2,2,20) ZMK_MOCK_RELEASE(2,2,20)
+    ZMK_MOCK_PRESS(2,3,20) ZMK_MOCK_RELEASE(2,3,100)
+    ZMK_MOCK_RELEASE(1,6,250)
+    // Right-hand Cmd with C+V sends Cmd+backtick for macOS window cycling.
+    ZMK_MOCK_PRESS(1,6,250)
+    ZMK_MOCK_PRESS(2,2,15) ZMK_MOCK_PRESS(2,3,15)
+    ZMK_MOCK_RELEASE(2,2,15) ZMK_MOCK_RELEASE(2,3,100)
+    ZMK_MOCK_RELEASE(1,6,250)
+    // The L+U physical keys send their Sym bindings, not the Base combo.
+    ZMK_MOCK_PRESS(3,5,250)
+    ZMK_MOCK_PRESS(0,6,15) ZMK_MOCK_PRESS(0,7,15)
+    ZMK_MOCK_RELEASE(0,6,15) ZMK_MOCK_RELEASE(0,7,100)
+    ZMK_MOCK_RELEASE(3,5,250)
+    // The overlapping fence also works if C+V arrive before X.
+    ZMK_MOCK_PRESS(2,2,10) ZMK_MOCK_PRESS(2,3,10) ZMK_MOCK_PRESS(2,1,10)
+    ZMK_MOCK_RELEASE(2,3,15) ZMK_MOCK_RELEASE(2,2,15) ZMK_MOCK_RELEASE(2,1,500)
+    // X retains its hold-for-Option behavior outside a combo.
+    ZMK_MOCK_PRESS(2,1,300)
+    ZMK_MOCK_PRESS(0,8,20) ZMK_MOCK_RELEASE(0,8,100)
+    ZMK_MOCK_RELEASE(2,1,250)
     // Unbound last event lets the preceding release settle before exit.
     ZMK_MOCK_PRESS(0,4,500)
   >;

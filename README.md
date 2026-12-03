@@ -20,7 +20,7 @@ The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is 
 | Backspace / Nav | Space / Num |
 | Tab / Mouse | Escape / Fun |
 
-Magic tap activates one-shot Shift; double-tap starts Caps Word. F+D sends a backtick. W+F+D types the Raycast snippet trigger `;;fence` and does not itself send Enter. These use the same physical keys as the previous F+P and W+F+P chords. See [MIRYOKU.md](MIRYOKU.md) for the timing, symbol layer and controls, and [the full layer diagram](draw/miryoku-layers.png).
+Magic tap activates one-shot Shift; double-tap starts Caps Word. Eight Base-layer chords provide punctuation, backtick and the fenced-block trigger; C+V sends backtick and X+C+V types the Raycast trigger `;;fence` without Enter. See [the combo diagram](draw/miryoku-combos.png) or [light overlay](draw/miryoku-combo-overlay.png), [MIRYOKU.md](MIRYOKU.md) for timing and controls, and [the full layer diagram](draw/miryoku-layers.png).
 
 For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hud/README.md). The firmware build includes its layer signal; the Mac app requires the documented pinned source and privacy patch.
 
@@ -28,7 +28,7 @@ For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hu
 
 These instructions are for the **default Miryoku configuration**, a Mac and a wireless Totem with a XIAO nRF52840 in each half. This config assumes the original Totem matrix and left-central wiring; the controller model is confirmed, but the purchased board's wiring has not yet been verified. Check the seller's wiring or source against `config/boards/shields/totem/` before flashing.
 
-The left and right halves use **different firmware files**. The right-half firmware for the G/H and previous DH sources is identical when rebuilt with the same settings, so the existing compatible right half should not need reflashing for this alphabet change. The freshly built right UF2 differs by eight bytes from the older saved right UF2, so those files are not byte-identical. The latest left file on this Mac is `build/firmware/totem_left_13key_gh_familiar.uf2`; the matching right file is `totem_right_13key_gh_familiar.uf2`. `totem_left_13key_colemak_dh_no_repeat.uf2` is the previous 13+13 trial and a rollback. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
+The left and right halves use **different firmware files**. The right-half firmware for the G/H and previous DH sources is identical when rebuilt with the same settings; the existing compatible right half should not need reflashing for these central-side keymap changes. The latest left file on this Mac is `build/firmware/totem_left_13key_gh_combos.uf2`; the compatible right file is `totem_right_13key_gh_familiar.uf2`. `totem_left_13key_gh_familiar.uf2` is the G/H build without these punctuation combos and is a rollback. For a fresh installation, flash each half separately. The UF2 files are generated locally in `build/firmware/`, which Git ignores. They are not included when you clone the repository.
 
 ### Build locally with Docker
 

@@ -41,9 +41,38 @@ Hold the **right inner Enter/Sym thumb**. The left-hand keys below are shown in 
 
 The parentheses are sent as shifted US number keycodes; applying Shift again does not turn them into angle brackets. For `<` and `>`, use Shift with comma and period. For `?`, use Shift with slash. On the right half, Sym also has `! @ # $` across the usable top row, `%` on the inner home key, and `^ & * +` across the usable bottom row; the right home modifiers remain available. These right-hand symbols take the same hand as the Sym thumb, so test whether they are comfortable.
 
-F+D on Base sends backtick, and W+F+D sends the existing Raycast fence trigger. These are the same physical keys as the old F+P and W+F+P chords; D has replaced P on that key. Both use a 50 ms chord window, so very fast overlapping F/D typing can trigger the backtick; try it during real typing. The fence types `;;fence` and **does not send Enter**; expansion requires the imported `raycast-code-fence.json` snippet in Raycast. Test in an unsent field, including terminal agents, because applications can interpret snippet expansion differently. The fence is also on Fun + the left inner home index key. A plain backtick is also on Sym + the left bottom index key and Nav + the left top middle-finger key.
+## Base-layer punctuation combos
 
-Additional punctuation combos are **ideas for a later trial**, not active. Earlier ideas used the old F+P labels; on the current alphabet those physical positions are F+D, which already sends backtick. Reassigning them requires considering the overlapping W+F+D fence as well. Letter-pair collisions, rolling across chords, Shift and timing all need testing.
+Press the listed keys together within 50 ms. The combos apply only on Base;
+Sym and the other layers retain their normal bindings.
+
+| Keys | Result |
+| --- | --- |
+| W+F | comma |
+| F+D | full stop |
+| L+U | question mark |
+| U+Y | backslash |
+| C+V | backtick |
+| X+C+V | fenced-block trigger |
+| M+J | single quote |
+| J+P | double quote |
+
+L+U uses a 75 ms prior-idle guard because `lu` is a common letter sequence:
+if another non-modifier key was pressed less than 75 ms before the chord, it
+will type letters instead. A brief pause after the preceding key may be needed
+before using `?`. The guard reduces some accidental triggers; it cannot prevent
+all of them, such as an overlapping L/U roll after a longer pause. The other
+combos have no prior-idle guard. Try ordinary prose and shortcuts as well as
+deliberate chords, and adjust the timing if either misses or misfires occur.
+
+The fence types `;;fence` and **does not send Enter**; expansion requires the
+imported `raycast-code-fence.json` snippet in Raycast. Test in an unsent field,
+including terminal agents, because applications can interpret snippet
+expansion differently. The fence is also on Fun + the left inner home index
+key. Backtick is also on Sym + the left bottom index key and Nav + the left top
+middle-finger key. For macOS Cmd+backtick, hold right N/Cmd and press C+V.
+Cmd+C and Cmd+V can be typed separately; rolling C and V together within the
+chord window can instead trigger the backtick shortcut.
 
 ## Num, navigation, mouse and controls
 
@@ -56,6 +85,8 @@ Hold **right outer Escape/Fun** for F1–F12 on the left in a numpad-like arrang
 ## Diagrams and builds
 
 - [Base layout](draw/miryoku-base.png)
+- [Punctuation combos](draw/miryoku-combos.png)
+- [Base with light combo overlays](draw/miryoku-combo-overlay.png)
 - [All layers](draw/miryoku-layers.png)
 - [Nav and Mouse together](draw/miryoku-nav-mouse.png)
 - [Research notes and standard-Colemak comparison](docs/13-key-layout-research.md)

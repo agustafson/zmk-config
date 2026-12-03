@@ -249,11 +249,11 @@ draw_config:
 
     text.footer { fill: #596b83; font-size: 12px; }
 
-    rect.combo { fill: #123756; stroke: #123756; }
+    rect.combo { fill: #e5e9ec; fill-opacity: 0.72; stroke: #aeb9c1; stroke-opacity: 0.8; }
 
-    text.combo { fill: #ffffff; font-size: 13px; }
+    text.combo { fill: #34414a; font-size: 13px; }
 
-    text.combo.hold, text.combo.shifted { fill: #dceaf6; font-size: 8px; }
+    text.combo.hold, text.combo.shifted { fill: #596975; font-size: 8px; }
 
     rect.held { fill: #bce5db; stroke: #429a87; }
 
@@ -261,7 +261,7 @@ draw_config:
 
     text.ghost { fill: #77869a; }
 
-    path.combo { stroke: #759cb7; stroke-width: 1.5; fill: none; }
+    path.combo { stroke: #aeb9c1; stroke-opacity: 0.8; stroke-width: 1.5; fill: none; }
 
 
     text.label, text.footer { stroke: none; }

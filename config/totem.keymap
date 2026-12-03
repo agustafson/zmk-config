@@ -33,8 +33,17 @@
   };
   combos {
     compatible = "zmk,combos";
-    combo_grave { key-positions = <2 3>; bindings = <&kp GRAVE>; timeout-ms = <50>; layers = <0>; };
-    combo_fence { key-positions = <1 2 3>; bindings = <&direct_fence>; timeout-ms = <50>; layers = <0>; };
+    // Base only: other layers retain their own meanings at these positions.
+    combo_comma     { key-positions = <1 2>;      bindings = <&kp COMMA>;        timeout-ms = <50>; layers = <0>; };
+    combo_period    { key-positions = <2 3>;      bindings = <&kp DOT>;          timeout-ms = <50>; layers = <0>; };
+    // LU occurs in ordinary words. The guard also requires a brief pause
+    // after the previous non-modifier key before using this chord.
+    combo_question  { key-positions = <6 7>;      bindings = <&kp QMARK>;        timeout-ms = <50>; require-prior-idle-ms = <75>; layers = <0>; };
+    combo_backslash { key-positions = <7 8>;      bindings = <&kp BSLH>;         timeout-ms = <50>; layers = <0>; };
+    combo_grave     { key-positions = <23 24>;    bindings = <&kp GRAVE>;        timeout-ms = <50>; layers = <0>; };
+    combo_fence     { key-positions = <22 23 24>; bindings = <&direct_fence>;    timeout-ms = <50>; layers = <0>; };
+    combo_squote    { key-positions = <27 28>;    bindings = <&kp SQT>;          timeout-ms = <50>; layers = <0>; };
+    combo_dquote    { key-positions = <28 29>;    bindings = <&kp DQT>;          timeout-ms = <50>; layers = <0>; };
   };
 };
 

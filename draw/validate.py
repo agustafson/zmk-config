@@ -14,7 +14,9 @@ for index in list(range(20)) + list(range(21, 31)):
     assert tap(layers['Base'][index]) == tap(layers['Tap'][index])
 # The four excluded diagonal index positions stay blank on every layer.
 assert all(not tap(keys[i]) for keys in layers.values() for i in (4, 5, 25, 26))
-assert [combo['p'] for combo in data['combos']] == [[2,3], [1,2,3]]
+assert [combo['p'] for combo in data['combos']] == [[1,2],[2,3],[6,7],[7,8],[23,24],[22,23,24],[27,28],[28,29]]
+assert [combo['k'] for combo in data['combos']] == [',','.','?','\\','`','Fence',"'",'"']
+assert all(combo.get('l') == ['Base'] for combo in data['combos'])
 assert layers['Base'][32]['t'] == 'Magic' and layers['Base'][32]['h'] == 'Shift'
 assert layers['Base'][33] == {'t':'Bspc','h':'Nav'}
 assert layers['Base'][36] == {'t':'Space','h':'Num'}

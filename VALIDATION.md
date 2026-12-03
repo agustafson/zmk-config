@@ -1,5 +1,11 @@
 # Validation
 
+## G/H punctuation combos, 4 December 2026
+
+- The left XIAO nRF52840 firmware compiled with the eight Base-only chords and is saved locally as `totem_left_13key_gh_combos.uf2`. The right UF2 rebuilt byte-for-byte identical to the previous G/H right UF2; no right-hand flash is needed for this change. The prior `totem_left_13key_gh_familiar.uf2` is retained locally as a rollback. UF2 files are ignored by Git.
+- The native-simulator scenario checked every chord, including C+V backtick, X+C+V fence with X pressed both first and last, and all punctuation. It checked that the fence types `;;fence` without Enter, that sequential Cmd+C/Cmd+V and Cmd+backtick work, that X still holds Option, and that the physical L/U keys retain their Sym bindings. A fast P/L/U sequence demonstrated the 75 ms L+U prior-idle guard, and a deliberate L+U chord after a pause produced `?`. The guard cannot prevent all false activations, especially an L/U roll after a longer pause; it can also require a pause when deliberately typing `?`.
+- All layer diagrams and two combo diagrams were rebuilt with light, partly transparent combo styling; the HUD importer accepted 38 keys, ten layers and eight combos. The new firmware, typing timing and HUD have not yet been tried on the physical keyboard.
+
 ## QWERTY-familiar G/H trial, 3 December 2026
 
 - Left and right XIAO nRF52840 firmware built with pinned ZMK, Zephyr and HUD. The new right firmware is byte-for-byte identical to a rebuild of the previous DH source with the same settings. It differs by eight bytes from the older saved right UF2; existing compatible right firmware should still work, but the new right UF2 is available if needed. The left G/H and prior 13+13 DH UF2s are saved locally and ignored by Git.

@@ -97,7 +97,7 @@ static int fence_released(struct zmk_behavior_binding *binding,
     return raise_zmk_keycode_state_changed_from_encoded(GRAVE, false, event.timestamp);
 }
 
-/* Optional command-aware backtick behavior retained for the F+P chord. */
+/* Optional command-aware backtick behavior retained for alternative layouts. */
 static int fence_pressed(struct zmk_behavior_binding *binding,
                          struct zmk_behavior_binding_event event) {
     return fence_action_pressed(binding, event, true, false);
@@ -119,7 +119,7 @@ DT_INST_FOREACH_STATUS_OKAY(COMBO_FENCE_INST)
 #undef DT_DRV_COMPAT
 #define DT_DRV_COMPAT custom_behavior_fence
 
-/* The W+F+P chord invokes the snippet trigger without a modifier. */
+/* The X+C+V chord and Fun layer invoke the snippet trigger without a modifier. */
 static int direct_fence_pressed(struct zmk_behavior_binding *binding,
                                 struct zmk_behavior_binding_event event) {
     return fence_action_pressed(binding, event, false, true);
