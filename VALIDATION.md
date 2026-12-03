@@ -1,5 +1,11 @@
 # Validation
 
+## Nav, Num and Fun cleanup
+
+- Nav no longer has its former double-tap controls or bottom-row Option. Page Up/Down and Shift+arrow selection remain in their previous positions. Num's right hand keeps only its home modifiers, apart from the previously retained far-pinky Meh key and the Num thumb.
+- Fun puts Volume Up on the right index top, Mute on the right inner home key, and Volume Down on the right index bottom. Base 2× moves to the right bottom ring position so locked Fun still has an exit; the Media layer remains available.
+- Diagrams and HUD definitions were regenerated and validated. The GitHub Actions native-simulator fixtures cover the emptied keys, Nav paging and Shift+arrow, the volume controls, the Media → Fun → Base exit, and the Num pad. Refer to the Actions run for the firmware build and test result; physical testing remains necessary.
+
 ## Revised Num pad, 4 December 2026
 
 - The Num layer places `+`, `-`, `/` on the pinky column and `.` on the left inner thumb. These four behaviors mask a held Shift while sending their requested symbol; the digits retain ordinary number-row Shift behavior.

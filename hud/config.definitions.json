@@ -1212,13 +1212,13 @@
    ],
    "Nav": [
     {
-     "tap": "Boot 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Tap 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1266,7 +1266,7 @@
      "type": "key"
     },
     {
-     "tap": "Base 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1344,19 +1344,19 @@
      "type": "key"
     },
     {
-     "tap": "Opt",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Lock Num 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Lock Nav 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1938,7 +1938,7 @@
      "type": "key"
     },
     {
-     "tap": "Base 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -1950,13 +1950,13 @@
      "type": "key"
     },
     {
-     "tap": "Tap 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Boot 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2064,19 +2064,19 @@
      "type": "key"
     },
     {
-     "tap": "Lock Num 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Lock Nav 2×",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Opt",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2398,7 +2398,7 @@
      "type": "key"
     },
     {
-     "tap": "Base 2×",
+     "tap": "Vol +",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2452,7 +2452,7 @@
      "type": "key"
     },
     {
-     "tap": "",
+     "tap": "Mute",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -2530,13 +2530,13 @@
      "type": "key"
     },
     {
-     "tap": "Mute",
+     "tap": "",
      "hold": "",
      "shifted": "",
      "type": "key"
     },
     {
-     "tap": "Vol +",
+     "tap": "Base 2×",
      "hold": "",
      "shifted": "",
      "type": "key"
@@ -3250,8 +3250,8 @@
     "Middle click"
    ],
    "Nav": [
-    "Boot 2×",
-    "Tap 2×",
+    "",
+    "",
     "`",
     "PgUp",
     "",
@@ -3259,7 +3259,7 @@
     "Line start",
     "Up",
     "Line end",
-    "Base 2×",
+    "",
     "Ctrl",
     "Opt",
     "Shift",
@@ -3275,9 +3275,9 @@
      "h": "4 mods"
     },
     "",
-    "Opt",
-    "Lock Num 2×",
-    "Lock Nav 2×",
+    "",
+    "",
+    "",
     "",
     "",
     "Paste",
@@ -3443,10 +3443,10 @@
     },
     "",
     "",
-    "Base 2×",
     "",
-    "Tap 2×",
-    "Boot 2×",
+    "",
+    "",
+    "",
     "-",
     {
      "t": "4",
@@ -3488,9 +3488,9 @@
     },
     "",
     "",
-    "Lock Num 2×",
-    "Lock Nav 2×",
-    "Opt",
+    "",
+    "",
+    "",
     "",
     {
      "t": "Meh",
@@ -3608,7 +3608,7 @@
     "F9",
     "",
     "",
-    "Base 2×",
+    "Vol +",
     "",
     "Tap 2×",
     "Boot 2×",
@@ -3617,7 +3617,7 @@
     "F5",
     "F6",
     "Fence",
-    "",
+    "Mute",
     "Cmd",
     "Shift",
     "Opt",
@@ -3633,8 +3633,8 @@
     "",
     "",
     "Vol -",
-    "Mute",
-    "Vol +",
+    "",
+    "Base 2×",
     "Lock Media 2×",
     {
      "t": "Meh",

@@ -11,7 +11,7 @@ jobs:
     container: zmkfirmware/zmk-build-arm:stable
     steps:
       - uses: actions/checkout@v4
-      - name: Test Num layer and Shift behavior
+      - name: Test Num, Nav and Fun layer behavior
         shell: bash
         run: |
           set -eu
@@ -26,3 +26,8 @@ jobs:
             -DZMK_EXTRA_MODULES="$GITHUB_WORKSPACE"
           build-numtest/zephyr/zmk.exe > /tmp/totem-numtest-events.log
           python3 "$GITHUB_WORKSPACE/tests/num_pad/check_log.py" /tmp/totem-numtest-events.log
+          west build -s zmk/app -d build-layertest -b native_sim//zmk_test_mock -- \
+            -DCONFIG_ASSERT=y -DZMK_CONFIG="$GITHUB_WORKSPACE/tests/layer_controls" \
+            -DZMK_EXTRA_MODULES="$GITHUB_WORKSPACE"
+          build-layertest/zephyr/zmk.exe > /tmp/totem-layertest-events.log
+          python3 "$GITHUB_WORKSPACE/tests/layer_controls/check_log.py" /tmp/totem-layertest-events.log

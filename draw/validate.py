@@ -26,7 +26,10 @@ for pos, number, shifted in [(22,'1','!'),(23,'2','@'),(24,'3','#'),
     assert layers['Num'][pos] == {'t':number,'s':shifted}
 assert layers['Num'][17] == 'Shift' and layers['Num'][32]['h'] == 'Shift'
 assert [layers['Num'][i] for i in (0,10,21,34)] == ['+','-','/','.']
+assert all(not tap(layers['Num'][i]) for i in list(range(5,10)) + list(range(26,31)))
+assert [tap(k) for k in layers['Num'][16:20]] == ['Cmd','Shift','Opt','Ctrl']
 assert layers['Nav'][3] == 'PgUp' and layers['Nav'][14] == 'PgDn'
+assert all(not tap(layers['Nav'][i]) for i in (0,1,9,21,22,23,24))
 assert layers['Mouse'][3] == 'Scroll Up' and layers['Mouse'][14] == 'Scroll Down'
 assert layers['Nav'][6:9] == ['Line start','Up','Line end']
 assert layers['Nav'][15:19] == ['Redo','Left','Down','Right']
@@ -37,7 +40,8 @@ assert [tap(k) for k in layers['Sym'][10:15]] == [',','.','/',';','\\']
 assert [tap(k) for k in layers['Sym'][21:25]] == ["'",'-','=','`']
 assert layers['Sym'][12]['s'] == '?' and layers['Sym'][21]['s'] == '"'
 assert layers['Fun'][14] == 'Fence'
-assert layers['Fun'][27:31] == ['Vol -','Mute','Vol +','Lock Media 2×']
+assert layers['Fun'][6] == 'Vol +' and layers['Fun'][15] == 'Mute'
+assert layers['Fun'][27:31] == ['Vol -','','Base 2×','Lock Media 2×']
 assert all(layers['Media'][i]['s'] == 'Clear' for i in range(27,31))
 assert 'Extra' not in layers
 print('PASS: 13+13 geometry, thumbs, punctuation, navigation and controls')

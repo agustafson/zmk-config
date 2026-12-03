@@ -6,7 +6,7 @@ The integration is pinned to HUD commit `ddf52fb44a29fd7de2b260a465604c016b93445
 
 ## 1. Flash the updated left half
 
-The latest 13+13 G/H firmware includes the revised Num pad and punctuation chords. Firmware files in `~/dev/zmk-config/build/firmware/` are ignored by Git and will not appear in a fresh clone. `totem_left_13key_gh_combos.uf2` is the previous G/H build and a rollback. Download the latest GitHub Actions artifact or follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart` and the instructions produce `totem_left.uf2` and `totem_right.uf2`.
+The latest 13+13 G/H firmware includes the revised Nav, Num and Fun layers. Firmware files in `~/dev/zmk-config/build/firmware/` are ignored by Git and will not appear in a fresh clone. `totem_left_13key_gh_numpad.uf2` is the previous G/H build and a rollback. Download the latest GitHub Actions artifact or follow the [main build instructions](../README.md#build-and-flash-the-totem); the left build includes `-S layer-hud-usb-uart` and the instructions produce `totem_left.uf2` and `totem_right.uf2`.
 
 1. Connect the **left** half over USB and press its reset button twice quickly.
 2. Copy the latest GitHub Actions left UF2 (or a freshly built `totem_left.uf2`) to the `XIAO-SENSE` bootloader drive.

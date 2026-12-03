@@ -53,9 +53,9 @@ U_NP, U_NP, &magic_shift LSHFT 0, &kp BSPC, &kp TAB, &kp RET, &kp SPACE, &kp ESC
 // Inverted-T. Page Up/Down use the left index top and inner-home positions,
 // avoiding both the excluded diagonal keys and the pinky column.
 #define MIRYOKU_LAYER_NAV \
-U_BOOT, &u_to_U_TAP, &kp GRAVE, &kp PG_UP, U_NA, U_NA, &kp LG(LEFT), &kp UP, &kp LG(RIGHT), &u_to_U_BASE, \
+U_NA, U_NA, &kp GRAVE, &kp PG_UP, U_NA, U_NA, &kp LG(LEFT), &kp UP, &kp LG(RIGHT), U_NA, \
 &kp LCTRL, &kp LALT, &kp LSHFT, &kp LGUI, &kp PG_DN, U_RDO, &kp LEFT, &kp DOWN, &kp RIGHT, U_NU, \
-U_NA, &kp RALT, &u_to_U_NUM, &u_to_U_NAV, U_NA, U_NA, U_PST, U_CPY, U_CUT, U_UND, \
+U_NA, U_NA, U_NA, U_NA, U_NA, U_NA, U_PST, U_CPY, U_CUT, U_UND, \
 U_NP, U_NP, &trans, U_NA, U_NA, &kp RET, &kp BSPC, &kp ESC, U_NP, U_NP
 
 // Match mouse motion and vertical scroll to the customized Nav positions.
@@ -72,9 +72,9 @@ U_NA, &kp RALT, &u_to_U_FUN, &u_to_U_MEDIA, U_NA, &u_out_tog, &u_bt_sel_0, &u_bt
 U_NP, U_NP, &trans, U_NA, U_NA, &kp C_STOP, &kp C_PP, &kp C_MUTE, U_NP, U_NP
 
 #define MIRYOKU_LAYER_NUM \
-&numpad_plus, &kp N7, &kp N8, &kp N9, U_NA, U_NA, &u_to_U_BASE, U_NA, &u_to_U_TAP, U_BOOT, \
+&numpad_plus, &kp N7, &kp N8, &kp N9, U_NA, U_NA, U_NA, U_NA, U_NA, U_NA, \
 &numpad_minus, &kp N4, &kp N5, &kp N6, &kp EQUAL, U_NA, &kp LGUI, &kp LSHFT, &kp LALT, &kp LCTRL, \
-&numpad_divide, &kp N1, &kp N2, &kp N3, U_NA, U_NA, &u_to_U_NUM, &u_to_U_NAV, &kp RALT, U_NA, \
+&numpad_divide, &kp N1, &kp N2, &kp N3, U_NA, U_NA, U_NA, U_NA, U_NA, U_NA, \
 U_NP, U_NP, &trans, &kp N0, &numpad_decimal, U_NA, U_NA, U_NA, U_NP, U_NP
 
 #define MIRYOKU_LAYER_SYM \
@@ -84,9 +84,9 @@ U_NP, U_NP, &trans, &kp N0, &numpad_decimal, U_NA, U_NA, U_NA, U_NP, U_NP
 U_NP, U_NP, &trans, U_NA, U_NA, U_NA, U_NA, U_NA, U_NP, U_NP
 
 #define MIRYOKU_LAYER_FUN \
-&kp F12, &kp F7, &kp F8, &kp F9, U_NA, U_NA, &u_to_U_BASE, U_NA, &u_to_U_TAP, U_BOOT, \
-&kp F11, &kp F4, &kp F5, &kp F6, &direct_fence, U_NA, &kp LGUI, &kp LSHFT, &kp LALT, &kp LCTRL, \
-&kp F10, &kp F1, &kp F2, &kp F3, U_NA, U_NA, &kp C_VOL_DN, &kp C_MUTE, &kp C_VOL_UP, &u_to_U_MEDIA, \
+&kp F12, &kp F7, &kp F8, &kp F9, U_NA, U_NA, &kp C_VOL_UP, U_NA, &u_to_U_TAP, U_BOOT, \
+&kp F11, &kp F4, &kp F5, &kp F6, &direct_fence, &kp C_MUTE, &kp LGUI, &kp LSHFT, &kp LALT, &kp LCTRL, \
+&kp F10, &kp F1, &kp F2, &kp F3, U_NA, U_NA, &kp C_VOL_DN, U_NA, &u_to_U_BASE, &u_to_U_MEDIA, \
 U_NP, U_NP, &trans, &kp SPACE, &kp TAB, U_NA, U_NA, U_NA, U_NP, U_NP
 
 #define MIRYOKU_LAYER_BUTTON \
