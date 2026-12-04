@@ -6,6 +6,30 @@ on:
 jobs:
   build:
     uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@4dd95d7840eb3d5a3f59bb29fbf1ab054715ef85
+  layer-diagram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install drawing dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
+          python -m pip install -r draw/requirements.txt
+      - name: Generate and validate diagrams
+        run: |
+          python draw/render.py
+          python draw/validate.py
+      - name: Upload essential layer diagram
+        uses: actions/upload-artifact@v4
+        with:
+          name: essential-layer-diagram
+          path: |
+            draw/miryoku-essential.png
+            draw/miryoku-essential.svg
+          if-no-files-found: error
   numpad-test:
     runs-on: ubuntu-latest
     container: zmkfirmware/zmk-build-arm:stable

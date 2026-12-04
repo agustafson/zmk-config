@@ -104,6 +104,7 @@ overlap with Nav and Mouse. Tap Z normally to type Z.
 
 ## Diagrams and builds
 
+- Essential layers: [PNG](draw/miryoku-essential.png) · [SVG](draw/miryoku-essential.svg)
 - [Base layout](draw/miryoku-base.png)
 - [Number layer with shifted symbols](draw/miryoku-num.png)
 - [Punctuation combos](draw/miryoku-combos.png)

@@ -20,7 +20,7 @@ The extra left pinky is Hyper (Cmd+Ctrl+Option+Shift); the extra right pinky is 
 | Backspace / Nav | Space / Num |
 | Tab / Mouse | Escape / Fun |
 
-Magic tap activates one-shot Shift; double-tap starts Caps Word. Eight Base-layer chords provide punctuation, backtick and the fenced-block trigger; C+V sends backtick and X+C+V types the Raycast trigger `;;fence` without Enter. See [the combo diagram](draw/miryoku-combos.png) or [light overlay](draw/miryoku-combo-overlay.png), [MIRYOKU.md](MIRYOKU.md) for timing and controls, and [the full layer diagram](draw/miryoku-layers.png).
+Magic tap activates one-shot Shift; double-tap starts Caps Word. Eight Base-layer chords provide punctuation, backtick and the fenced-block trigger; C+V sends backtick and X+C+V types the Raycast trigger `;;fence` without Enter. See the [essential layers diagram](draw/miryoku-essential.png) ([SVG](draw/miryoku-essential.svg)), [the combo diagram](draw/miryoku-combos.png) or [light overlay](draw/miryoku-combo-overlay.png), [MIRYOKU.md](MIRYOKU.md) for timing and controls, and [the full layer diagram](draw/miryoku-layers.png).
 
 For the optional, layer-only on-screen overlay, see the [ZMK Layer HUD setup](hud/README.md). The firmware build includes its layer signal; the Mac app requires the documented pinned source and privacy patch.
 
@@ -82,7 +82,7 @@ Once this repository has a GitHub remote and has been pushed, a push triggers th
 - `config/` contains the active ZMK configuration, Totem shield and vendored Miryoku files. `config/miryoku/custom_config.h` contains the personal layer overrides.
 - `build.yaml` selects the left and right XIAO BLE targets. `.github/workflows/build.yml` builds both halves on GitHub Actions.
 - `zephyr/`, `src/` and `dts/` form the custom ZMK module for the fence trigger; they are needed to build the active layout.
-- `draw/` contains generated diagrams and their generator. `tests/` contains simulator checks; [VALIDATION.md](VALIDATION.md) describes what has and has not been tested.
+- `draw/` contains generated diagrams and their generator. Every GitHub Actions build generates a fresh Base, Num, Sym and Nav diagram as the `essential-layer-diagram` artifact (PNG and SVG). Checked-in images are updated locally by running `python draw/render.py` with the dependencies in `draw/requirements.txt`; they are not automatically committed by Actions. `tests/` contains simulator checks; [VALIDATION.md](VALIDATION.md) describes what has and has not been tested.
 - `alternatives/` contains other layouts for reference and separate builds. `docs/` contains the learning plan.
 
 A push triggers the GitHub Actions build; download artifacts from the successful run for the commit you intend to flash. Dependencies are pinned in `config/west.yml`. The prior local builds and simulated key tests are documented in [VALIDATION.md](VALIDATION.md). Do not treat the firmware as verified on physical hardware.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check the physical layout and important relationships in the drawing."""
 from pathlib import Path
+import xml.etree.ElementTree as ET
 import yaml
 
 data = yaml.safe_load((Path(__file__).resolve().parent / 'keymap.yaml').read_text())
@@ -44,4 +45,9 @@ assert layers['Fun'][6] == 'Vol +' and layers['Fun'][15] == 'Mute'
 assert layers['Fun'][27:31] == ['Vol -','','Base 2×','Lock Media 2×']
 assert all(layers['Media'][i]['s'] == 'Clear' for i in range(27,31))
 assert 'Extra' not in layers
+# The compact reference must show precisely the four frequently used layers.
+essential = ET.parse(Path(__file__).resolve().parent / 'miryoku-essential.svg').getroot()
+labels = [''.join(node.itertext()) for node in essential.iter('{http://www.w3.org/2000/svg}text')
+          if 'label' in node.get('class', '').split()]
+assert labels == ['Base', 'Num', 'Sym', 'Nav'], labels
 print('PASS: 13+13 geometry, thumbs, punctuation, navigation and controls')
